@@ -12,7 +12,8 @@
     "baseAtk": 351.5922196,
     "baseDef": 808.51919724,
     "ascStatKey": "critDMG_",
-    "ascStatValue": 0.384
+    "ascStatValue": 0.384,
+    "panelConversions": ["eleMas_from_atk_"]
   },
   "hit_definitions_json": {
     "normal": {
@@ -245,7 +246,8 @@
   "buffs": {
     "self_modifiers_json": {
       "lunarcharged_dmg_": 0.2,
-      "eleMas_from_atk_": 0.08
+      "eleMas_from_atk_": 0.08,
+      "eleMas_from_atk_cap_": 160.0
     },
     "self_conditional_modifiers_json": [
       {
