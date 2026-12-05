@@ -9,14 +9,79 @@
  },
  "buffs": {
   "self_modifiers_json": {},
-  "self_conditional_modifiers_json": [],
+  "self_conditional_modifiers_json": [
+   {
+    "source": "12438",
+    "conditionKey": "revitalizingSparkAtk",
+    "description": "R1 Song of Our Covenant: after the wielder has been off-field for at least 5s they gain Revitalizing Spark, ATK +20/25/30/35/40% (R1-R5), canceled once they have been on-field for more than 10s. A swap-in buffer's on-field window or an off-field wielder (the buff persists while off-field). R2-R5 in refinementStates.",
+    "states": {
+     "active": {
+      "atk_": 0.2
+     }
+    },
+    "refinementStates": {
+     "R2": {
+      "active": {
+       "atk_": 0.25
+      }
+     },
+     "R3": {
+      "active": {
+       "atk_": 0.3
+      }
+     },
+     "R4": {
+      "active": {
+       "atk_": 0.35
+      }
+     },
+     "R5": {
+      "active": {
+       "atk_": 0.4
+      }
+     }
+    }
+   },
+   {
+    "source": "12438",
+    "conditionKey": "revitalizingSparkSwitchIn",
+    "description": "R1 Song of Our Covenant: switching the wielder on-field in combat while Revitalizing Spark is up deals AoE DMG equal to 280/350/420/490/560% of ATK (R1-R5), once every 14s. Modelled as a supplementary hit -- its own rotation target (weapon/extraHit), weight = how many times it fires (at most once per 14s); physical, scales with ATK, Physical DMG Bonus and CRIT only (no other DMG% bonuses). R2-R5 in refinementStates.",
+    "states": {
+     "active": {
+      "all_extraHitFromAtk_": 2.8
+     }
+    },
+    "refinementStates": {
+     "R2": {
+      "active": {
+       "all_extraHitFromAtk_": 3.5
+      }
+     },
+     "R3": {
+      "active": {
+       "all_extraHitFromAtk_": 4.2
+      }
+     },
+     "R4": {
+      "active": {
+       "all_extraHitFromAtk_": 4.9
+      }
+     },
+     "R5": {
+      "active": {
+       "all_extraHitFromAtk_": 5.6
+      }
+     }
+    }
+   }
+  ],
   "team_modifiers_json": {},
   "team_conditional_modifiers_json": [],
   "others_modifiers_json": {},
   "others_conditional_modifiers_json": []
  },
  "source": {
-  "nanokaVersion": "7.2.52",
-  "note": "7.3 4-star claymore, added 2026-11-21 from nanoka 7.2.52 as BASE STATS ONLY (510 ATK / 45.9% ER). The passive 'Song of Our Covenant' has no text in any nanoka locale yet (the JP name still carries a placeholder suffix), so it cannot be modelled; the R1..R5 params are [5.0, 0.2, 2.8, 14.0, 10.0] .. [5.0, 0.4, 5.6, 14.0, 10.0] (the 0.2..0.4 and 2.8..5.6 rows scale with refinement). Fill the buffs once the text ships."
+  "nanokaVersion": "7.2.54",
+  "note": "7.3 4-star claymore, added 2026-11-21 from nanoka 7.2.52 with base stats only (510 ATK / 45.9% ER); the passive got its text in 7.2.54 and was modelled then from param_list [5.0, atk_ 0.2..0.4, proc 2.8..5.6, ICD 14.0, 10.0]: an off-field ATK% buff (revitalizingSparkAtk) and the switch-in AoE proc (revitalizingSparkSwitchIn, weapon/extraHit target)."
  }
 }

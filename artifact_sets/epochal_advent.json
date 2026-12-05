@@ -1,0 +1,22 @@
+{
+  "set_key": "EpochalAdvent",
+  "display_name": "Epochal Advent",
+  "buffs": {
+    "self_modifiers_json": {
+      "atk_": 0.18
+    },
+    "self_conditional_modifiers_json": [
+      {
+        "conditionKey": "4pc_undying_radiance_crit",
+        "source": "EpochalAdvent",
+        "description": "4pc (7.3, nanoka 7.2.54): using an Elemental Skill, Elemental Burst or a Normal Attack grants 1 Starspark (max 2, one lost every 3s on-field); while holding at least 1 the wearer has Undying Radiance: CRIT Rate of their Cryo DMG +20%, and a further +20% if that Cryo DMG is Stellar Glimmer reaction DMG. Applied as cryo_critRate_ 0.2 + stellarglimmer_critRate_ 0.2, so a Cryo Stellar instance gets +40% and a plain Cryo hit +20%. Caveat: the wearer's NON-Cryo Stellar instances (e.g. Danica's Electro Stellar-Conduct hits) would also pick up the +20% stellarglimmer half, which the text does not grant -- only enable this on Cryo characters.",
+        "modifiers": {
+          "cryo_critRate_": 0.2,
+          "stellarglimmer_critRate_": 0.2
+        }
+      }
+    ],
+    "team_modifiers_json": {},
+    "team_conditional_modifiers_json": []
+  }
+}

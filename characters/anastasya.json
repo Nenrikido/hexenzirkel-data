@@ -947,7 +947,7 @@
       "c1_otherEleMas": 60.0,
       "c1_sealedGrantMult": 3.0,
       "c2_love_stellarglimmer_critDMG_": 0.5,
-      "c2_honor_originalDmg": 1.25,
+      "c2_honor_originalDmg": 1.3,
       "c2_stellarglimmer_elevation": 0.05,
       "c4_accoladeMult": 1.3,
       "c6_love_triumphMult": 2.0,
@@ -957,8 +957,8 @@
     },
     "source": {
       "provider": "nanoka",
-      "endpoint": "https://static.nanoka.cc/gi/7.2.53/en/character/10000149.json",
-      "nanokaVersion": "7.2.53",
+      "endpoint": "https://static.nanoka.cc/gi/7.2.54/en/character/10000149.json",
+      "nanokaVersion": "7.2.54",
       "assumptions": {
         "constellation": 0,
         "characterLevel": 90,
@@ -966,7 +966,7 @@
         "skillTalentLevel": 10,
         "burstTalentLevel": 10
       },
-      "note": "7.3 character (the Tsaritsa), added 2026-11-21 from nanoka 7.2.52, updated 2026-11-23 to 7.2.53 (beta v4) (pre-release data; GO and Amber have nothing). EVERY hit key is our guess and must be reconciled with GO. Lv10 base, `boosted` Lv13 for burst (C3) and skill (C5). All hits ATK-scaled (no label names a stat). Every Stellar instance has a Stellar-Conduct and a Stellar Swirl twin (*StellarconductDmg / *StellarswirlDmg): the Radiance state picks one, never both. skill.crownDmg is the Palestar Crown's Cryo instance (x2 per attack; under Radiance the 2nd becomes crownStellar*). skill.spear0..4Dmg are the Blessing of Honor Blessed Spear Normal Attacks (Normal Attack DMG, uninfusable Cryo; 2nd x2, 4th x3, 5th x3 instances) and spear{n}Stellar* the final instance of each under Radiance. Burst: loveDmg (To the New World), crownBurstStellar* (the extra Crown instance during it), triumphStellar* (Palestar Edict: Triumph), evernightStellar* (The Evernight Yields to Dawn), doom1Dmg (x5, Elemental Skill DMG per the glossary) + doom1/2/3Stellar*. constellation6.* = Triumph x2.0 / Doom 3rd x2.5, borrowed from the burst table (derivedFrom). 7.2.53 cut the Blessed Spear Stellar instances (x0.84 spears 1-3, x0.88 spears 4-5) and Doom 1st/2nd Stellar (x0.6 / x0.833), swapped C6 to Triumph 200% / Doom 250%, and its text now agrees with the params on A4 (+10%) and C2 (+50%)."
+      "note": "7.3 character (the Tsaritsa), added 2026-11-21 from nanoka 7.2.52, updated 2026-11-23 to 7.2.53 (beta v4) (pre-release data; GO and Amber have nothing). EVERY hit key is our guess and must be reconciled with GO. Lv10 base, `boosted` Lv13 for burst (C3) and skill (C5). All hits ATK-scaled (no label names a stat). Every Stellar instance has a Stellar-Conduct and a Stellar Swirl twin (*StellarconductDmg / *StellarswirlDmg): the Radiance state picks one, never both. skill.crownDmg is the Palestar Crown's Cryo instance (x2 per attack; under Radiance the 2nd becomes crownStellar*). skill.spear0..4Dmg are the Blessing of Honor Blessed Spear Normal Attacks (Normal Attack DMG, uninfusable Cryo; 2nd x2, 4th x3, 5th x3 instances) and spear{n}Stellar* the final instance of each under Radiance. Burst: loveDmg (To the New World), crownBurstStellar* (the extra Crown instance during it), triumphStellar* (Palestar Edict: Triumph), evernightStellar* (The Evernight Yields to Dawn), doom1Dmg (x5, Elemental Skill DMG per the glossary) + doom1/2/3Stellar*. constellation6.* = Triumph x2.0 / Doom 3rd x2.5, borrowed from the burst table (derivedFrom). 7.2.53 cut the Blessed Spear Stellar instances (x0.84 spears 1-3, x0.88 spears 4-5) and Doom 1st/2nd Stellar (x0.6 / x0.833), swapped C6 to Triumph 200% / Doom 250%, and its text now agrees with the params on A4 (+10%) and C2 (+50%). 7.2.54: only the C2 Honor param moved (1.25 -> 1.3, text still 125%; param used)."
     }
   },
   "buffs": {
@@ -981,12 +981,12 @@
         "gating": {
           "constellationMin": 2
         },
-        "description": "C2, Honor half: for 15s after a HELD skill, Anastasya's Normal Attacks (the Blessed Spear sequence), The Evernight Yields to Dawn and Palestar Edict: Doom deal 125% of their original DMG -- a base-DMG multiplier on exactly those hits (honorc2_dmg_ scope, both Cryo and Stellar forms).",
+        "description": "C2, Honor half: for 15s after a HELD skill, Anastasya's Normal Attacks (the Blessed Spear sequence), The Evernight Yields to Dawn and Palestar Edict: Doom deal 130% of their original DMG (7.2.54 param 1.3; its text still says 125%, but in v4 the params proved right every time) -- a base-DMG multiplier on exactly those hits (honorc2_dmg_ scope, both Cryo and Stellar forms).",
         "states": [
           {
             "value": "Honor (held skill)",
             "modifiers": {
-              "honorc2_base_dmg_": 0.25
+              "honorc2_base_dmg_": 0.3
             }
           }
         ]

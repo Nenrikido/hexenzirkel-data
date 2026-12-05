@@ -1,0 +1,22 @@
+{
+  "set_key": "EmpyreanSojourn",
+  "display_name": "Empyrean Sojourn",
+  "buffs": {
+    "self_modifiers_json": {
+      "enerRech_": 0.2
+    },
+    "self_conditional_modifiers_json": [
+      {
+        "conditionKey": "4pc_skill_burst_dmg",
+        "source": "EmpyreanSojourn",
+        "description": "4pc (7.3, nanoka 7.2.54): Elemental Skill and Elemental Burst DMG +25%, unconditional. The 4pc text ends with 'This may gain completely new blessings once the Xiao Lanterns rise high in the sky once more...' -- a further effect is expected (Lantern Rite), so re-check this set when that ships.",
+        "modifiers": {
+          "skill_dmg_": 0.25,
+          "burst_dmg_": 0.25
+        }
+      }
+    ],
+    "team_modifiers_json": {},
+    "team_conditional_modifiers_json": []
+  }
+}

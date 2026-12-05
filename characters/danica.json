@@ -460,15 +460,15 @@
       "c1_royalGuardEnhance": 1.0,
       "c2_raiseAChorusStacks": 10.0,
       "c2_othersFlatAtkRatio": 0.8,
-      "c2_cleanerFlatAtkRatio_text": 3.5,
+      "c2_cleanerFlatAtkRatio": 5.0,
       "c2_cleanerMaxStacks": 2.0,
       "c2_cleansingEdictPurgeMult": 1.5,
       "c6_stellarConduct_elevation": 0.15
     },
     "source": {
       "provider": "nanoka",
-      "endpoint": "https://static.nanoka.cc/gi/7.2.53/en/character/10000147.json",
-      "nanokaVersion": "7.2.53",
+      "endpoint": "https://static.nanoka.cc/gi/7.2.54/en/character/10000147.json",
+      "nanokaVersion": "7.2.54",
       "assumptions": {
         "constellation": 0,
         "characterLevel": 90,
@@ -476,7 +476,7 @@
         "skillTalentLevel": 10,
         "burstTalentLevel": 10
       },
-      "note": "7.3 character, added 2026-11-21 from nanoka 7.2.52, updated 2026-11-23 to 7.2.53 (beta v4) (pre-release data under the 7.2 build; neither GO nor Amber carry her yet). EVERY hit key is our guess in GO style and must be reconciled with GO when it ships her sheet. Base sections are Lv10 (5-star C0); `boosted` holds Lv13 for the burst (C3) and the skill (C5). No label names a stat, so every hit is ATK-scaled (her whole kit scales on ATK). Storm Anchor Normal Attacks (on-field with the anchor out) come from the SKILL table but are Normal Attack DMG, Electro, uninfusable: skill.anchorNormal0..3, the 3rd hit is x2 (one instance, weight 2). Will to Protect / Will to Purge are Stellar-Conduct reaction DMG. The burst 2/3/4-hit is one multiplier (weight 3); hit1StellarDmg / hit5StellarDmg are the EXTRA Stellar-Conduct instances under Radiance only. 7.2.53: talents unchanged; C1 Royal Guard +100% (text now matches the param), C6 elevation 20% -> 15%, C2 reworked (Raise a Chorus). Text-vs-param mismatch left (text used): C2 Cleaner bonus 350% of ATK, param_list[4] = 5.0."
+      "note": "7.3 character, added 2026-11-21 from nanoka 7.2.52, updated 2026-11-23 to 7.2.53 (beta v4) (pre-release data under the 7.2 build; neither GO nor Amber carry her yet). EVERY hit key is our guess in GO style and must be reconciled with GO when it ships her sheet. Base sections are Lv10 (5-star C0); `boosted` holds Lv13 for the burst (C3) and the skill (C5). No label names a stat, so every hit is ATK-scaled (her whole kit scales on ATK). Storm Anchor Normal Attacks (on-field with the anchor out) come from the SKILL table but are Normal Attack DMG, Electro, uninfusable: skill.anchorNormal0..3, the 3rd hit is x2 (one instance, weight 2). Will to Protect / Will to Purge are Stellar-Conduct reaction DMG. The burst 2/3/4-hit is one multiplier (weight 3); hit1StellarDmg / hit5StellarDmg are the EXTRA Stellar-Conduct instances under Radiance only. 7.2.53: talents unchanged; C1 Royal Guard +100% (text now matches the param), C6 elevation 20% -> 15%, C2 reworked (Raise a Chorus). 7.2.54: talents and params unchanged; the C2 text now agrees with the param (Cleaner bonus 500% of ATK), and the combat-entry Cleansing Edict is no longer once per battle but blocked only while a Storm Anchor is active. Will to Protect / Will to Purge are now labelled Stellar-Conduct DMG, as already modelled."
     }
   },
   "buffs": {
@@ -652,7 +652,7 @@
         "gating": {
           "constellationMin": 2
         },
-        "description": "C2 Stillness Amid Searing Sands, OTHERS half (7.2.53 rework; conditionKey kept from the old 'Let Us Toast' name so saved boards still resolve): summoning the Storm Anchor gives every nearby party member 10 Raise a Chorus stacks; each Stellar-Conduct hit consumes one and gains flat DMG equal to 80% of DANICA's ATK (stellarconduct_dmgInc, outside the Stellar brackets). Type her ATK. This entry applies to EVERY Stellar-Conduct hit of the scored character: use it only when the rotation's Stellar-Conduct hits are covered by the 10 stacks (re-summoning the anchor or a held-NA Will to Purge resets them), otherwise put stellarconduct_dmgInc on the hits that consume a stack via bonusStats. Danica's OWN half (Maid: Cleaner form, consumes up to 2 stacks on a Stellar-Conduct hit, +350% of her ATK per the text; param_list says 5.0) is one hit: give that rotation target bonusStats {\"stellarconduct_dmgInc_from_atk_\": 3.5}. Not modelled: the once-per-battle Cleansing Edict (enter combat with Will to Protect, then a held-NA Will to Purge at 150% of its original DMG).",
+        "description": "C2 Stillness Amid Searing Sands, OTHERS half (7.2.53 rework; conditionKey kept from the old 'Let Us Toast' name so saved boards still resolve): summoning the Storm Anchor gives every nearby party member 10 Raise a Chorus stacks; each Stellar-Conduct hit consumes one and gains flat DMG equal to 80% of DANICA's ATK (stellarconduct_dmgInc, outside the Stellar brackets). Type her ATK. This entry applies to EVERY Stellar-Conduct hit of the scored character: use it only when the rotation's Stellar-Conduct hits are covered by the 10 stacks (re-summoning the anchor or a held-NA Will to Purge resets them), otherwise put stellarconduct_dmgInc on the hits that consume a stack via bonusStats. Danica's OWN half (Maid: Cleaner form, consumes up to 2 stacks on a Stellar-Conduct hit, +500% of her ATK; text and param agree since 7.2.54) is one hit: give that rotation target bonusStats {\"stellarconduct_dmgInc_from_atk_\": 5.0}. Not modelled: the Cleansing Edict (enter combat with Will to Protect, then a held-NA Will to Purge at 150% of its original DMG).",
         "statInput": {
           "stat": "atk",
           "default": 3000,
