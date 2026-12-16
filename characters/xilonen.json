@@ -15,7 +15,7 @@
   },
   "hit_definitions_json": {
     "normal": {
-      "hit1Dmg": {
+      "0": {
         "element": "physical",
         "dmgBonusKeys": ["normal_dmg_", "physical_dmg_", "all_dmg_"],
         "components": [
@@ -24,28 +24,172 @@
             "multKey": "p0_mult"
           }
         ]
+      },
+      "1": {
+        "element": "physical",
+        "dmgBonusKeys": ["normal_dmg_", "physical_dmg_", "all_dmg_"],
+        "components": [
+          {
+            "scalingKey": "atk",
+            "multKey": "p1_mult"
+          }
+        ]
+      },
+      "2": {
+        "element": "physical",
+        "dmgBonusKeys": ["normal_dmg_", "physical_dmg_", "all_dmg_"],
+        "components": [
+          {
+            "scalingKey": "atk",
+            "multKey": "p3_mult"
+          }
+        ]
+      },
+      "ns0": {
+        "element": "geo",
+        "dmgBonusKeys": ["normal_dmg_", "geo_dmg_", "all_dmg_", "bladeroller_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p9_mult"
+          }
+        ]
+      },
+      "ns1": {
+        "element": "geo",
+        "dmgBonusKeys": ["normal_dmg_", "geo_dmg_", "all_dmg_", "bladeroller_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p10_mult"
+          }
+        ]
+      },
+      "ns2": {
+        "element": "geo",
+        "dmgBonusKeys": ["normal_dmg_", "geo_dmg_", "all_dmg_", "bladeroller_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p11_mult"
+          }
+        ]
+      },
+      "ns3": {
+        "element": "geo",
+        "dmgBonusKeys": ["normal_dmg_", "geo_dmg_", "all_dmg_", "bladeroller_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p12_mult"
+          }
+        ]
+      }
+    },
+    "charged": {
+      "dmg": {
+        "element": "physical",
+        "dmgBonusKeys": ["charged_dmg_", "physical_dmg_", "all_dmg_"],
+        "components": [
+          {
+            "scalingKey": "atk",
+            "multKey": "p4_mult"
+          }
+        ]
+      }
+    },
+    "plunging": {
+      "dmg": {
+        "element": "physical",
+        "dmgBonusKeys": ["plunging_dmg_", "physical_dmg_", "all_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p6_mult"
+          }
+        ]
+      },
+      "low": {
+        "element": "physical",
+        "dmgBonusKeys": ["plunging_dmg_", "physical_dmg_", "all_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p7_mult"
+          }
+        ]
+      },
+      "high": {
+        "element": "physical",
+        "dmgBonusKeys": ["plunging_dmg_", "physical_dmg_", "all_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p8_mult"
+          }
+        ]
+      },
+      "ns_dmg": {
+        "element": "geo",
+        "dmgBonusKeys": ["plunging_dmg_", "geo_dmg_", "all_dmg_", "bladeroller_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p6_mult"
+          }
+        ]
+      },
+      "ns_low": {
+        "element": "geo",
+        "dmgBonusKeys": ["plunging_dmg_", "geo_dmg_", "all_dmg_", "bladeroller_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p7_mult"
+          }
+        ]
+      },
+      "ns_high": {
+        "element": "geo",
+        "dmgBonusKeys": ["plunging_dmg_", "geo_dmg_", "all_dmg_", "bladeroller_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p8_mult"
+          }
+        ]
       }
     },
     "skill": {
-      "skillDmg": {
+      "rushDmg": {
         "element": "geo",
         "dmgBonusKeys": ["skill_dmg_", "geo_dmg_", "all_dmg_"],
         "components": [
           {
-            "scalingKey": "atk",
+            "scalingKey": "def",
             "multKey": "p0_mult"
           }
         ]
       }
     },
     "burst": {
-      "hit1": {
+      "skillDmg": {
         "element": "geo",
         "dmgBonusKeys": ["burst_dmg_", "geo_dmg_", "all_dmg_"],
         "components": [
           {
-            "scalingKey": "atk",
+            "scalingKey": "def",
             "multKey": "p0_mult"
+          }
+        ]
+      },
+      "beatDmg": {
+        "element": "geo",
+        "dmgBonusKeys": ["burst_dmg_", "geo_dmg_", "all_dmg_"],
+        "components": [
+          {
+            "scalingKey": "def",
+            "multKey": "p4_mult"
           }
         ]
       }
@@ -76,6 +220,14 @@
       "skill": {
         "p0_mult": 3.4048,
         "p1_mult": 0.39
+      },
+      "charged": {
+        "p4_mult": 1.93284
+      },
+      "plunging": {
+        "p6_mult": 1.352988,
+        "p7_mult": 2.705403,
+        "p8_mult": 3.379194
       }
     },
     "boosted": {
@@ -122,6 +274,14 @@
       "p11_mult": 1.30101,
       "p12_mult": 1.700544
     },
+    "charged": {
+      "p4_mult": 1.8054
+    },
+    "plunging": {
+      "p6_mult": 1.26378,
+      "p7_mult": 2.527025,
+      "p8_mult": 3.15639
+    },
     "source": {
       "goCommit": "2937f8a80846b18c3495b7657c0bae5c78c82606",
       "assumptions": {
@@ -154,6 +314,48 @@
               "normal_dmgIncFromDef_": 0.65,
               "charged_dmgIncFromDef_": 0.65,
               "plunging_dmgIncFromDef_": 0.65
+            }
+          }
+        ]
+      },
+      {
+        "conditionKey": "a1NetotiliztlisEchoes",
+        "source": "Xilonen",
+        "description": "A1 Netotiliztli's Echoes: while in Nightsoul's Blessing, if fewer than 2 of Xilonen's Source Samples have been converted (i.e. at most one Pyro/Hydro/Cryo/Electro teammate), her Normal and Plunging Attacks deal 30% increased DMG. Only her Blade Roller hits happen in that state, so it is scoped to them with bladeroller_dmg_ (normal/ns0-ns3, plunging/ns_dmg/ns_low/ns_high) and does not reach her Physical normals. With 2+ converted samples she regains Nightsoul points instead (no damage).",
+        "states": [
+          {
+            "value": "fewer than 2 converted samples",
+            "modifiers": {
+              "bladeroller_dmg_": 0.3
+            }
+          }
+        ]
+      },
+      {
+        "conditionKey": "a4PortableArmoredSheath",
+        "source": "Xilonen",
+        "description": "A4 Portable Armored Sheath: when a nearby party member triggers a Nightsoul Burst, Xilonen's DEF +20% for 15s. Her own first A4 clause triggers a Nightsoul Burst when her Nightsoul points reach the maximum (once per 14s), so it is up in most of her own rotations.",
+        "states": [
+          {
+            "value": "on",
+            "modifiers": {
+              "def_": 0.2
+            }
+          }
+        ]
+      },
+      {
+        "conditionKey": "c6ImperishableNightCarnival",
+        "source": "Xilonen",
+        "description": "C6 Imperishable Night Carnival: in Nightsoul's Blessing, sprinting, leaping or using Normal/Plunging Attacks grants Imperishable Night's Blessing for 5s (CD 15s): her Normal and Plunging Attacks deal 300% of her DEF as increased DMG. Scoped to the Blade Roller hits (bladeroller_dmgIncFromDef_). Uptime is the rotation's call: weight only the hits that land inside the 5s window, or use the uptime field.",
+        "gating": {
+          "constellationMin": 6
+        },
+        "states": [
+          {
+            "value": "on",
+            "modifiers": {
+              "bladeroller_dmgIncFromDef_": 3.0
             }
           }
         ]
