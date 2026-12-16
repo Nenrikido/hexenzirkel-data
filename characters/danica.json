@@ -337,6 +337,11 @@
             "multKey": "hit5StellarDmg_mult"
           }
         ]
+      },
+      "royalGuardAtkDisp": {
+        "statKey": "atk",
+        "ratio": 0.1,
+        "cap": 400.0
       }
     }
   },
