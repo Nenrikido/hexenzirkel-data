@@ -1220,5 +1220,279 @@
         "states": []
       }
     ]
+  },
+  "descriptions_json": {
+    "source": {
+      "provider": "amber",
+      "amberId": "10000149",
+      "retrievedAt": "2026-12-27",
+      "markupRevision": 1
+    },
+    "locales": {
+      "en": {
+        "talents": {
+          "auto": {
+            "name": "The Dawn Beyond the Everwinter",
+            "desc": "<k>Normal Attack</k>\nPerforms up to 5 consecutive shots with a bow.\n\n<k>Charged Attack</k>\nPerforms a more precise <k>Aimed Shot</k> with increased DMG.\nWhile aiming, Cryo will accumulate on the arrowhead. A fully charged Cryo arrow will deal <e:cryo>Cryo DMG</e>.\n\n<k>Plunging Attack</k>\nFires off a shower of arrows in mid-air before falling and striking the ground, hitting opponents along the path and dealing AoE DMG upon impact."
+          },
+          "skill": {
+            "name": "Polestar's Divine Judgment",
+            "desc": "Reveals the true nature of Transcendence, dealing <e:cryo>AoE Cryo DMG</e> and unleashing her power in different ways and gaining different <k>Blessings</k> depending on whether the skill is tapped or held.\n\n<k>Tap</k>\nGains the Blessing of <k>Love</k> and summons the <k>Palestar Crown</k>, an heirloom of the imperial court.\nThe <k>Palestar Crown</k> follows the active character and deals 2 instances of <e:cryo>AoE Cryo DMG</e> to nearby opponents every 2s.\n<k>Radiance: Stellar Glimmer</k>: The second instance of DMG dealt by each <k>Palestar Crown</k> attack becomes <e:cryo>AoE Cryo DMG</e> that is considered DMG from the corresponding Stellar Glimmer reaction.\n\n<k>Hold</k>\nGains the Blessing of <k>Honor</k> and demonstrates the consummate skill at arms passed down by the imperial court.\nIn this mode, Anastasya's Normal Attacks are replaced by a sequence of up to 5 attacks with the <k>Blessed Spear: Dolgomernoye</k>, dealing <e:cryo>AoE Cryo DMG</e> that cannot be overridden by other Elemental Infusions. She cannot perform Charged Attacks in this mode, and gains increased interruption resistance along with the ability to move over water.\n<k>Radiance: Stellar Glimmer</k>: The final instance of DMG from each Normal Attack performed with the <k>Blessed Spear</k> becomes <e:cryo>AoE Cryo DMG</e> that is considered DMG from the corresponding Stellar Glimmer reaction."
+          },
+          "burst": {
+            "name": "To the New World",
+            "desc": "Anastasya's current <k>Blessing</k> determines which Elemental Burst she can use and how she wields the power of <k>Sealing</k>.\n\n<k>To the New World</k>\nCan be used while Anastasya holds the Blessing of <k>Love</k>. Deals <e:cryo>AoE Cryo DMG</e> and pauses the Palestar Crown's duration timer.\nDuring this time, all nearby party members deal increased Stellar Glimmer reaction DMG, and the Palestar Crown deals 1 additional instance of <e:cryo>AoE Cryo DMG</e> that is considered Stellar-Conduct reaction DMG with each attack. Anastasya also <k>Seals</k> herself when she switches off-field during this time. When her <k>Sealed</k> state ends, she can use the special Unsealing Elemental Skill <k>Palestar Edict: Triumph</k>.\n\n<k>The Evernight Yields to Dawn</k>\nCan be used while Anastasya holds the Blessing of <k>Honor</k>. Unleashes the power of the <k>Blessed Spear</k>, dealing <e:cryo>AoE Cryo DMG</e> considered Stellar-Conduct reaction DMG, and pauses the Blessing's duration timer.\nAnastasya also <k>Seals</k> up to 3 other party members. When the <k>Sealed</k> state ends, Anastasya can use the special unsealing Elemental Skill <k>Palestar Edict: Doom</k>.\n\n<k>Radiance: Stellar Glimmer</k>: All Stellar-Conduct reaction DMG described above is instead dealt as <e:cryo>AoE Cryo DMG</e> that is considered DMG from the corresponding Stellar Glimmer reaction."
+          }
+        },
+        "passives": [
+          {
+            "name": "The Radiant Reign of Night",
+            "desc": "All party members gain <k>Accolades</k> for 20s after Anastasya uses her Elemental Skill <k>Polestar's Divine Judgment</k>, increasing their CRIT DMG by 12%.\nWhen a party member is <k>Sealed</k>, their <k>Accolades</k> are temporarily divided equally among party members who are not <k>Sealed</k> until 8s after that character's Sealed state ends."
+          },
+          {
+            "name": "Lament for the Lost",
+            "desc": "While Anastasya is in the party, Stellar Glimmer reactions triggered by any party member gain the following effects:\n· <k>Stellar-Conduct</k>: The Polestar Field will be further enhanced each time it grants a buff, and creating a Starlight Prism will cause the Field to generate a buff instantly;\n· <k>Stellar Swirl</k>: Newly created Stellar Vortices and Drifting Vortices are also immediately raised to Level 2. This level increase can trigger once every 1s. Stellar Swirl's base reaction multiplier is increased by 10%."
+          },
+          {
+            "name": "Stellar Jubilee: Immaculate Return",
+            "desc": "Anastasya will be in the <k>Radiance: Stellar-Conduct</k> state while within a <k>Polestar Field</k>, and in the <k>Radiance: Stellar Swirl</k> state for 8s after a party member triggers a Stellar Swirl reaction nearby.\nParty members trigger Stellar-Conduct/Stellar Swirl reactions instead of Superconduct/Cryo Swirl reactions, respectively. Anastasya also increases party members' Stellar-Conduct and Stellar Swirl base DMG by 0.7% for every 100 ATK she has, up to a maximum increase of 14%."
+          },
+          {
+            "name": "The Falling Snow's Favor",
+            "desc": "Party members gradually restore HP while out of combat in Snezhnaya (excluding Nod-Krai). This does not take effect in Domains, Trounce Domains, or the Spiral Abyss.\nAdditionally, while Anastasya is in the party, the Eye of Graeae does not lose energy, and its energy is immediately replenished to 30% if it is below 30%."
+          }
+        ],
+        "constellations": [
+          {
+            "level": 1,
+            "name": "To Years Past, To Hearts Still Alight",
+            "desc": "The Ascension Passive <k>The Radiant Reign of Night</k> is enhanced: <k>Accolades</k> also increase the ATK of <e:cryo>Cryo</e> characters by 15% and the Elemental Mastery of characters of other Elemental Types by 60.\nAdditionally, when a character is <k>Sealed</k>, the equal division of <k>Accolades</k> will not cause the sharing characters' <k>Accolades</k> to be dispelled. When Anastasya is <k>Sealed</k>, the <k>Accolades</k> split equally between each of the other characters will provide 300% of their original bonuses."
+          },
+          {
+            "level": 2,
+            "name": "To Winter, All Who Taste Its Bite",
+            "desc": "After Anastasya uses her Elemental Skill, <k>Polestar's Divine Judgment</k>, the following effects apply based on her current Blessing:\n· <k>Love</k>: The CRIT DMG of Stellar Glimmer Reaction DMG dealt by all nearby party members is increased by 50% for 30s;\n· <k>Honor</k>: DMG dealt by Anastasya's Normal Attacks, Elemental Burst <k>The Evernight Yields to Dawn</k>, and special Unsealing Elemental Skill <k>Palestar Edict: Doom</k> is increased to 130% of the original for 15s.\n\nAdditionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is <k>Elevated</k> by 5%."
+          },
+          {
+            "level": 3,
+            "name": "To White Nights, Set Our Grief Afire",
+            "desc": "Increases the Level of the Elemental Burst <k>To the New World</k> by 3.\nMaximum upgrade level is 15."
+          },
+          {
+            "level": 4,
+            "name": "To Tyrants, Sing The Rebel's Choir",
+            "desc": "Enhances <k>Accolades</k>, increasing CRIT DMG, ATK, and Elemental Mastery bonuses to 130% of their original values."
+          },
+          {
+            "level": 5,
+            "name": "March On, Till Rot's Last Ember Dies",
+            "desc": "Increases the Level of <k>Polestar's Divine Judgment</k> by 3.\nMaximum upgrade level is 15."
+          },
+          {
+            "level": 6,
+            "name": "Look Up, a Dawn Unstained Shall Rise",
+            "desc": "After Anastasya uses her Elemental Skill, <k>Polestar's Divine Judgment</k>, the following effects apply based on her current Blessing:\n· <k>Love</k>: The next time another character is switched onto the field, an effect equivalent to <k>Palestar Edict: Triumph</k> will be triggered, dealing 200% of its original DMG. Additionally, Stellar Glimmer Reaction DMG dealt by all nearby party members is <k>Elevated</k> by 10%;\n· <k>Honor</k>: The next time the Elemental Skill is tapped, an effect equivalent to the third attack of <k>Palestar Edict: Doom</k> will be triggered, dealing 250% of its original DMG. If the other party members are not <k>Sealed</k>, Anastasya is considered to possess the <k>Accolades</k> of all party members for this attack. The above effects are removed when other party members' <k>Sealed</k> status ends. Additionally, Stellar Glimmer Reaction DMG dealt by Anastasya is <k>Elevated</k> by 20%.\n\nThe above effects last for 30s and can be triggered once every 15s."
+          }
+        ]
+      },
+      "fr": {
+        "talents": {
+          "auto": {
+            "name": "L'aube au-delà de l'hiver éternel",
+            "desc": "<k>Attaque normale</k>\nEnchaîne jusqu'à 5 tirs consécutifs.\n\n<k>Attaque chargée</k>\nEffectue un <k>tir visé</k> plus précis infligeant davantage de DGT.\nLors de la visée, la flèche se charge de glace, infligeant de considérables <e:cryo>DGT Cryo</e> quand elle est complètement chargée.\n\n<k>Attaque plongeante</k>\nTire une pluie de flèches depuis les airs et plonge au sol, attaquant les ennemis en chemin et infligeant des DGT de zone à l'impact."
+          },
+          "skill": {
+            "name": "Le jugement divin de l'étoile polaire",
+            "desc": "Anastasya révèle la véritable nature de la transcendance, infligeant des <e:cryo>DGT Cryo de zone</e>, libérant sa puissance de différentes manières selon la méthode de déclenchement et obtenant différentes <k>bénédictions</k>.\n\n<k>Appui simple</k>\nAccorde la bénédiction de l'<k>amour</k> et projette la <k>couronne de l'étoile pâle</k>, un héritage de la cour impériale.\nLa <k>couronne de l'étoile pâle</k> suit le personnage déployé et inflige deux fois des <e:cryo>DGT Cryo de zone</e> aux ennemis proches toutes les 2 s.\n<k>Radiance astrale</k> : les DGT infligés lors du 2e coup de la <k>couronne de l'étoile pâle</k> sont convertis en <e:cryo>DGT Cryo de zone</e> considérés comme des DGT de réaction astrale correspondante.\n\n<k>Appui long</k>\nAccorde la bénédiction de l'<k>honneur</k> et déploie une maîtrise exceptionnelle des armes héritée de la cour impériale.\nDans cet état, les attaques normales d'Anastasya sont converties en un enchaînement de 5 coups avec la <k>lance bénie « Dolgomernoye »</k>, infligeant des <e:cryo>DGT Cryo de zone</e> ne pouvant pas être enchantés, elle ne peut pas utiliser d'attaques chargées, sa RÉS à l'interruption augmente et elle peut se déplacer sur l'eau.\n<k>Radiance astrale</k> : les derniers DGT infligés par chaque coup d'une attaque normale avec la <k>lance bénie</k> sont convertis en <e:cryo>DGT Cryo de zone</e> considérés comme des DGT de réaction astrale correspondante."
+          },
+          "burst": {
+            "name": "Au nouveau monde",
+            "desc": "La <k>bénédiction</k> actuelle d'Anastasya détermine quel déchaînement élémentaire elle peut utiliser et comment elle manie le pouvoir du <k>scellement</k>.\n\n<k>Au nouveau monde</k>\nDisponible lorsque Anastasya bénéficie de la bénédiction de l'<k>amour</k>, cette attaque inflige des <e:cryo>DGT Cryo de zone</e> et met en pause la durée de la couronne de l'étoile pâle.\nPendant ce temps, les DGT de réaction astrale infligés par tous les personnages de l'équipe à proximité augmentent et l'attaque de la couronne de l'étoile pâle inflige une instance supplémentaire de <e:cryo>DGT Cryo de zone</e> considérés comme des DGT de réaction d'Astroconduction. De plus, Anastasya se <k>scelle</k> lorsqu'elle n'est plus déployée pendant ce temps et, à la fin du <k>scellement</k>, peut utiliser sa compétence élémentaire de descellement spéciale <k>Édit de l'étoile pâle : Triomphe</k>.\n\n<k>Nuit éternelle cédant devant l'aube</k>\nDisponible lorsque Anastasya bénéficie de la bénédiction de l'<k>honneur</k>, cette attaque libère la puissance de la <k>lance bénie</k> pour infliger des <e:cryo>DGT Cryo de zone</e> considérés comme des DGT de réaction d'Astroconduction et met en pause la durée de la bénédiction.\nDe plus, Anastasya <k>scelle</k> un maximum de 3 autres personnages dans l'équipe et, à la fin du <k>scellement</k>, peut utiliser sa compétence élémentaire de descellement spéciale <k>Édit de l'étoile pâle : Annihilation</k>.\n\n<k>Radiance astrale</k> : tous ces DGT de réaction d'Astroconduction sont convertis en <e:cryo>DGT Cryo de zone</e> considérés comme des DGT de réaction astrale correspondante."
+          }
+        },
+        "passives": [
+          {
+            "name": "Règne radieux de la nuit",
+            "desc": "Lorsque Anastasya a utilisé sa compétence élémentaire <k>Le jugement divin de l'étoile polaire</k>, tous les personnages de l'équipe obtiennent une <k>distinction</k> pendant 20 s : augmente les DGT CRIT de 12 %.\nSi un personnage de l'équipe est <k>scellé</k>, sa <k>distinction</k> est temporairement répartie équitablement entre les personnages de l'équipe qui ne sont pas <k>scellés</k> et ce, jusqu'à 8 s après la fin de son scellement."
+          },
+          {
+            "name": "Lamentation pour les disparus",
+            "desc": "Lorsque Anastasya fait partie de l'équipe, les réactions astrales de tous les personnages de l'équipe obtiennent les effets suivants :\n· <k>Réactions d'Astroconduction</k> : les effets bonus accordés par les étendues polaris sont davantage renforcés, et créer un prisme de lumière stellaire permet à l'étendue polaris d'accorder immédiatement un effet bonus.\n· <k>Réactions d'Astrodispersion</k> : les vortex stellaires et les vortex errants sont directement de Niv.2 lors de leur création, cet effet pouvant être déclenché une fois toutes les secondes, et le coefficient de DGT de base des réactions d'Astrodispersion augmente de 10 %."
+          },
+          {
+            "name": "Jubilé stellaire : Retour immaculé",
+            "desc": "Anastasya passe en <k>radiance « Astroconduction »</k> lorsqu'elle est dans une <k>étendue polaris</k>, et en <k>radiance « Astrodispersion »</k> pendant 8 s lorsqu'un personnage de l'équipe a déclenché une réaction d'Astrodispersion à proximité.\nLorsqu'un personnage de l'équipe déclenche une réaction de Supraconduction ou de Dispersion Cryo, elle est convertie en réaction d'Astroconduction ou d'Astrodispersion, dont les DGT de base augmentent selon l'ATQ d'Anastasya : chaque tranche de 100 pts d'ATQ augmente les DGT de base de ces réactions de 0,7 %, les DGT pouvant être augmentés d'un maximum de 14 % de cette manière."
+          },
+          {
+            "name": "Faveur de la neige tombante",
+            "desc": "Les personnages de l'équipe qui sont hors combat dans une zone de Snezhnaya, hormis Nod-Krai, récupère graduellement des PV. Cet effet ne s'applique pas dans les donjons, dans les Donjons de la conquête et dans les Profondeurs spiralées.\nDe plus, lorsque Anastasya fait partie de l'équipe, Œil de Graie ne perd pas d'énergie et son énergie est immédiatement restaurée à 30 % si elle est inférieure à ce seuil."
+          }
+        ],
+        "constellations": [
+          {
+            "level": 1,
+            "name": "Aux années passées, aux cœurs encore en flammes",
+            "desc": "L'effet de l'aptitude d'élévation <k>Règne radieux de la nuit</k> est renforcé : les <k>distinctions</k> augmentent également l'ATQ des personnages <e:cryo>Cryo</e> de 15 % et la maîtrise élémentaire des autres personnages de 60 pts.\nDe plus, lorsqu'un personnage est <k>scellé</k>, la répartition de sa <k>distinction</k> ne lui fait pas perdre la sienne<k></k>. Si Anastasya est scellée à cause de son déchaînement élémentaire <k>Au nouveau monde</k>, les <k>distinctions</k> divisées équitablement entre chacun des autres personnages passent à 300 % de leur valeur d'origine."
+          },
+          {
+            "level": 2,
+            "name": "À l'hiver, à tous ceux qui en subissent la morsure",
+            "desc": "Lorsque Anastasya a utilisé sa compétence élémentaire <k>Le jugement divin de l'étoile polaire</k>, les effets suivants sont appliqués selon sa bénédiction actuelle :\n· <k>Amour</k> : les DGT CRIT des DGT de réaction astrale infligés par tous les personnages de l'équipe à proximité augmentent de 50 % pendant 30 s.\n· <k>Honneur</k> : les attaques normales d'Anastasya, ainsi que son déchaînement élémentaire <k>Nuit éternelle cédant devant l'aube</k> et sa compétence élémentaire de descellement spéciale <k>Édit de l'étoile pâle : Annihilation</k>, infligent des DGT d'une valeur équivalant à 130 % des DGT d'origine pendant 15 s.\n\nDe plus, les DGT de réaction astrale infligés par tous les personnages de l'équipe à proximité bénéficient d'une <k>élévation</k> de 5 %."
+          },
+          {
+            "level": 3,
+            "name": "Aux nuits blanches, embrasons notre chagrin",
+            "desc": "Niveau d'aptitude <k>Au nouveau monde</k> +3.\nNiveau max : 15"
+          },
+          {
+            "level": 4,
+            "name": "Aux tyrans, chantez le chœur des rebelles",
+            "desc": "L'effet des <k>distinctions</k> est renforcé : les bonus de DGT CRIT, d'ATQ et de maîtrise élémentaire passent à 130 % de leur valeur d'origine."
+          },
+          {
+            "level": 5,
+            "name": "Marchez, jusqu'à ce que la dernière braise de la putréfaction s'éteigne",
+            "desc": "Niveau d'aptitude <k>Le jugement divin de l'étoile polaire</k> +3.\nNiveau max : 15"
+          },
+          {
+            "level": 6,
+            "name": "Levez les yeux, une aube immaculée arrivera",
+            "desc": "Lorsque Anastasya a utilisé sa compétence élémentaire <k>Le jugement divin de l'étoile polaire</k>, les effets suivants sont appliqués selon sa bénédiction actuelle :\n· <k>Amour</k> : la prochaine fois qu'un autre personnage est déployé sur le terrain, un effet similaire à <k>Édit de l'étoile pâle : Triomphe</k> est déclenché, infligeant des DGT d'une valeur équivalant à 200 % des DGT d'origine. De plus, les DGT de réaction astrale infligés par tous les personnages de l'équipe à proximité bénéficient d'une <k>élévation</k> de 10 %.\n· <k>Honneur</k> : la prochaine fois que la compétence élémentaire est utilisée avec un appui simple, un effet similaire à la phase 3 d'<k>Édit de l'étoile pâle : Annihilation</k> est déclenché, infligeant des DGT d'une valeur équivalant à 250 % des DGT d'origine. Si aucun autre personnage de l'équipe n'est <k>scellé</k>, Anastasya est considérée comme bénéficiant des <k>distinctions</k> de tous les personnages de l'équipe pour cette attaque. Ces effets sont annulés à la fin du <k>scellement</k> des autres personnages de l'équipe. De plus, les DGT de réaction astrale infligés par Anastasya bénéficient d'une <k>élévation</k> de 20 %.\n\nCes effets durent 30 s et peuvent être déclenchés une fois toutes les 15 s."
+          }
+        ]
+      },
+      "pt": {
+        "talents": {
+          "auto": {
+            "name": "Alvorada do Longo Inverno",
+            "desc": "<k>Ataque Normal</k>\nRealiza até 5 disparos consecutivos com um arco.\n\n<k>Ataque Carregado</k>\nRealiza um <k>Disparo com Mira </k>mais preciso e com Dano aumentado.\nAo mirar, Cryo se acumulará na ponta da flecha. Uma flecha completamente carregada com Cryo irá infligir <e:cryo>Dano Cryo</e>.\n\n<k>Ataque Imersivo</k>\nDispara uma chuva de flechas no ar que atingirão o solo rapidamente, alcançando os inimigos ao longo do caminho e infligindo Dano em uma AdE durante o impacto."
+          },
+          "skill": {
+            "name": "Julgamento Sagrado da Estrela Polar",
+            "desc": "Revela a essência da verdadeira Transcendência, causando <e:cryo>Dano Cryo em AdE</e> e lançando autoridades diferentes se pressionar ou manter pressionado, e obtém <k>Bênçãos</k> diferentes..\n\n<k>Pressionar</k>\nConcede a Bênção do <k>Amor</k> e arremessa a relíquia real <k>Coroa Sagrada da Estrela Azul</k>.\nA <k>Coroa Sagrada da Estrela Azul</k> segue o personagem ativo, e causa <e:cryo>Dano Cryo em AdE</e> duas vezes contra os inimigos próximos a cada 2s.\n<k>Brilho Reluzente: Brilho Estelar</k>: o segundo Dano causado por cada vez que a <k>Coroa Sagrada da Estrela Azul</k> atacar será convertido para causar <e:cryo>Dano Cryo em AdE</e> que é considerado Dano da Reação de Brilho Estelar correspondente.\n\n<k>Manter Pressionado</k>\nConcede a Bênção da <k>Honra</k>, demonstrando as habilidades militares da corte imperial.\nQuando estiver nesse modo, os Ataques Normais de Anastasya serão convertidos para <k>Armamento Abençoado: Dekhomenon</k>, que pode realizar até 5 golpes consecutivos, causando <e:cryo>Dano Cryo em AdE</e> que não pode ser substituído. Também não é possível realizar Ataques Carregados. Além disso, aumenta a RES contra Interrupção de Anastasya e permite ela se locomover sobre a água.\n<k>Brilho Reluzente: Brilho Estelar</k>: quando realizar um Ataque Normal com o <k>Armamento Abençoado</k>, o último Dano de cada golpe causará <e:cryo>Dano Cryo em AdE</e> que é considerado Dano de Brilho Estelar."
+          },
+          "burst": {
+            "name": "Novo Mundo",
+            "desc": "De acordo com a <k>Bênção</k> que Anastasya possuir, ela pode lançar o Supremo correspondente e usar a autoridade do <k>Selamento</k> de formas diferentes.\n\n<k>Novo Mundo</k>\nPode lançar ao possuir a Bênção do <k>Amor</k>, causando <e:cryo>Dano Cryo em AdE</e> e interrompendo a duração de Coroa Sagrada da Estrela Azul.\nNessa duração, aumenta o Dano de Reações de Brilho Estelar de todos os membros próximos da equipe, e quando a Coroa Sagrada da Estrela Azul atacar, causará uma instância adicional de <e:cryo>Dano Cryo em AdE</e> que é considerado Dano de Supercondutor Estelar. Depois que Anastasya sair de campo, ela se <k>Selará</k>, e quando o <k>Selamento</k> acabar, pode lançar a Habilidade Elemental especial removedora de selos <k>Édito das Estrelas Azuis: Retorno Triunfal</k>.\n\n<k>Alvorada da Noite Eterna</k>\nPode lançar ao possuir a Bênção <k>Honra</k>. Lança o poder do <k>Armamento Abençoado</k>, causando <e:cryo>Dano Cryo em AdE</e> que é considerado Dano de Supercondutor Estelar, interrompendo a contagem regressiva da duração da Bênção.\nAlém disso, Anastasya também <k>Selará</k> até 3 outros personagens da equipe, e quando a duração do <k>Selo</k> acabar, pode lançar a Habilidade Elemental especial removedora de selos <k>Édito das Estrelas Azuis: Julgamento Exterminador</k>,\n\n<k>Brilho Reluzente: Brilho Estelar</k>: todos os Danos de Supercondutor Estelar acima são alterados para <e:cryo>Dano Cryo em AdE</e> que é considerado Dano de Reações de Brilho Estelar correspondentes."
+          }
+        },
+        "passives": [
+          {
+            "name": "Reino Brilhante da Noite",
+            "desc": "Depois que Anastasya lançar sua Habilidade Elemental <k>Julgamento Sagrado da Estrela Polar</k>, todos os membros da equipe obtêm <k>Honrado</k> por 20s: aumenta o Dano CRIT em 12%.\nQuando um personagem da equipe for <k>Selado</k>, todo seu <k>Honrado</k> será dividido igualmente entre os membros da equipe que não estão <k>Selados</k>, até 8s após o fim do estado Selado desse personagem."
+          },
+          {
+            "name": "Lamento para os Perdidos",
+            "desc": "Quando Anastasya está na equipe, todos os membros da equipe que desencadearem Reações de Brilho Estelar obterão os seguintes efeitos respectivos:\n· <k>Supercondutor Estelar</k>: cada vez que o Campo da Estrela Polar conceder o bônus, aumenta mais um nível, e ao criar um Prisma de Brilho Estrelar, faz o Campo da Estrela Polar gerar imediatamente esse efeito de bônus.\n· <k>Redemoinho Estelar</k>: quando o Vórtice do Vento Estelar e Vórtice Flutuante forem criados, serão elevados para o nível 2. Esse efeito pode ser desencadeado uma vez por segundo. Além disso, aumenta o multiplicador básico de Redemoinho Estelar em 10%."
+          },
+          {
+            "name": "Bênção das Estrelas: Retorno Imaculado",
+            "desc": "Quando estiver no <k>Campo da Estrela Polar</k>/nos 8s após os personagens próximos da equipe desencadearem Redemoinho Estelar, Anastasya entrará nos estados <k>Brilho Reluzente: Supercondutor Estelar</k>/<k>Brilho Reluzente: Redemoinho Estelar</k> respectivamente.\nQuando um membro da equipe desencadear Supercondutor/Redemoinho Cryo, mudará para Supercondutor Estelar/Redemoinho Estelar, e com base no ATQ de Anastasya, aumenta o Dano Básico das reações acima causado pelos personagens: cada 100 de ATQ aumentam esse Dano Básico em 0.7%. É possível aumentar o Dano até 14% dessa forma."
+          },
+          {
+            "name": "Graça da Chuva de Neve",
+            "desc": "Os membros da equipe recuperam Vida gradualmente fora de combate em Snezhnaya (exceto em Nod-Krai). Esse efeito não pode ser ativado em domínios, Domínios Dizimados e Abismo do Espiral.\nAlém disso, quando Anastasya estiver na equipe, a energia do Olho de Graeae não diminuirá. Se a Energia cair para abaixo de 30%, regenerará imediatamente para 30%."
+          }
+        ],
+        "constellations": [
+          {
+            "level": 1,
+            "name": "Ao Passado, aos Corações Acesos",
+            "desc": "O Talento de Ascensão <k>Reino Brilhante da Noite</k> é fortalecido: <k>Honrado</k> aumenta o ATQ dos personagens <e:cryo>Cryo</e> em 15%, e aumenta a Proficiência Elemental dos personagens de outros Tipos Elementais em 60.\nAlém disso, quando o personagem estiver <k>Selado</k>, seu <k>Honrado</k> dividido não fará mais o <k>Honrado</k> desaparecer entre os membros da equipe com quem foi compartilhado. Quando Anastasya se selar ao lançar o Supremo <k>Novo Mundo</k>, o <k>Honrado</k> dividido para os outros membros da equipe será de 300% da quantidade original."
+          },
+          {
+            "level": 2,
+            "name": "Ao Inverno e Aqueles que o Provam",
+            "desc": "Depois de lançar a Habilidade Elemental <k>Julgamento Sagrado da Estrela Polar</k>, Anastasya obtém os respectivos efeitos de acordo com a Bênção que obteve:\n· <k>Amor</k>: aumenta o Dano CRIT de Reações de Brilho Estelar de todos os membros próximos da equipe em 50% por 30s.\n· <k>Honra</k>: o Ataque Normal, Supremo <k>Alvorada da Noite Eterna</k> e Habilidade Elemental removedora de selos <k>Édito das Estrelas Azuis: Julgamento Exterminador</k> de Anastasya causam 130% do Dano original por 15s.\n\nAlém disso, <k>Eleva</k> o Dano de Reações de Brilho Estelar causado por todos os membros próximos da equipe em 5%."
+          },
+          {
+            "level": 3,
+            "name": "Para Noites Brancas, Incendeiem Nosso Luto",
+            "desc": "Aumenta o nível do Supremo <k>Novo Mundo</k> em 3.\nO nível máximo de elevação é 15."
+          },
+          {
+            "level": 4,
+            "name": "Para Tiranos, Cantem o Coro dos Rebeldes",
+            "desc": "<k>Honrado</k> é fortalecido: o efeito de aumento de Dano CRIT, ATQ e Proficiência Elemental é alterado para 130% do valor original."
+          },
+          {
+            "level": 5,
+            "name": "Marchem, Até o Último Âmbar Apodrecido Morrer",
+            "desc": "Aumenta o nível da Habilidade Elemental <k>Julgamento Sagrado da Estrela Polar</k> em 3 níveis.\nO nível máximo de elevação é 15."
+          },
+          {
+            "level": 6,
+            "name": "Olhe para Cima, a Alvorada Imaculada se Erguerá",
+            "desc": "Depois de lançar a Habilidade Elemental <k>Julgamento Sagrado da Estrela Polar</k>, Anastasya obtém os respectivos efeitos de acordo com a Bênção que possui:\n· <k>Amor</k>: na próxima vez que trocar para outro personagem ativo, desencadeará um efeito equivalente a <k>Édito das Estrelas Azuis: Retorno Triunfal</k> uma vez, causando 200% do Dano original. Além disso, <k>Eleva</k> o Dano de Reações de Brilho Estelar por todos os membros da equipe em 10%.\n· <k>Honra</k>: na próxima vez que pressionar para lançar a Habilidade Elemental, desencadeará um efeito equivalente ao 3º golpe de <k>Édito das Estrelas Azuis: Julgamento Exterminador</k>, causando 250% do Dano original. Se os outros personagens ainda não estiverem <k>Selados</k>, o ataque de Anastasya será considerado como possuindo o <k>Honrado</k> de todos os personagens da equipe. Quando o <k>Selamento</k> dos outros personagens da equipe acabar, esse efeito será removido. Além disso, <k>Eleva</k> o Dano de Reações de Brilho Estelar causado por Anastasya em 20%.\n\nEsses efeitos duram 30s e podem ser desencadeados uma vez a cada 15s."
+          }
+        ]
+      },
+      "zh": {
+        "talents": {
+          "auto": {
+            "name": "长冬破晓",
+            "desc": "<k>普通攻击</k>\n进行至多五段的连续弓箭射击。\n\n<k>重击</k>\n进行伤害更高、更为精准的<k>瞄准射击</k>。\n瞄准时，冰元素会在箭矢上持续积聚。聚满了冰元素之力的箭矢会造成<e:cryo>冰元素伤害</e>。\n\n<k>下落攻击</k>\n从空中射出箭雨，并迅速下坠冲击地面，攻击下落路径上的敌人，在落地时造成范围伤害。"
+          },
+          "skill": {
+            "name": "极星圣裁",
+            "desc": "揭示「超越」的实质，造成<e:cryo>冰元素范围伤害</e>，依据点按、长按，以不同的方式解放权能，并获得不同的<k>加护</k>。\n\n<k>点按</k>\n赐予<k>「慈爱」</k>的加护，并掷出王廷传承的<k>苍星圣冕</k>。\n<k>苍星圣冕</k>会跟随当前场上角色，每2秒对附近的敌人造成两次<e:cryo>冰元素范围伤害</e>。\n<k>辉映·星烁</k>：<k>苍星圣冕</k>每次攻击时造成的第二次伤害，改为造成视为对应星烁反应伤害的<e:cryo>冰元素范围伤害</e>。\n\n<k>长按</k>\n赐予<k>「荣耀」</k>的加护，并展现王廷传承的精湛枪技。\n处于该模式下时，安娜丝塔夏的普通攻击将转为以<k>圣佑之枪·德戈梅诺</k>进行至多五段的连续攻击，造成无法被附魔覆盖的<e:cryo>冰元素范围伤害</e>，无法进行重击；此外，安娜丝塔夏的抗打断能力提升，并且可以在水面上移动。\n<k>辉映·星烁</k>：以<k>圣佑之枪</k>进行普通攻击时，每段攻击造成的最后一次伤害，改为造成视为对应星烁反应伤害的<e:cryo>冰元素范围伤害</e>。"
+          },
+          "burst": {
+            "name": "致新世界",
+            "desc": "依据安娜丝塔夏持有的<k>加护</k>，可以施放对应的元素爆发，并以不同的方式运用<k>封存</k>的权能。\n\n<k>致新世界</k>\n持有<k>「慈爱」</k>的加护时可以施放。造成<e:cryo>冰元素范围伤害</e>，并暂停苍星圣冕的持续时间计时。\n期间，队伍中附近的所有角色造成的星烁反应伤害提升，且苍星圣冕在攻击时会额外造成一次视为星超导反应伤害的<e:cryo>冰元素范围伤害</e>；安娜丝塔夏切换至队伍后台时，还会将自身<k>封存</k>，并在<k>封存</k>结束时，可以施放特殊的解封元素战技<k>苍星圣敕·凯旋</k>。\n\n<k>永夜将明</k>\n持有<k>「荣耀」</k>的加护时可以施放。解放<k>圣佑之枪</k>的力量，造成视为星超导反应伤害的<e:cryo>冰元素范围伤害</e>，并暂停加护的持续时间计时。\n此外，安娜丝塔夏还会<k>封存</k>队伍中至多三名其他角色，并在<k>封存</k>结束时，可以施放特殊的解封元素战技<k>苍星圣敕·裁灭</k>。\n\n<k>辉映·星烁</k>：上述所有星超导反应伤害改为造成视为对应星烁反应伤害的<e:cryo>冰元素范围伤害</e>。"
+          }
+        },
+        "passives": [
+          {
+            "name": "煌夜的明威",
+            "desc": "安娜丝塔夏施放元素战技<k>极星圣裁</k>后，队伍中所有角色获得持续20秒的<k>荣勋</k>：暴击伤害提升12%。\n队伍中的角色被<k>封存</k>时，直至封存结束的8秒后，其所拥有的<k>荣勋</k>将会暂时均分给未被<k>封存</k>的角色。"
+          },
+          {
+            "name": "未挽的悼亡",
+            "desc": "安娜丝塔夏在队伍中时，队伍中所有角色触发的星烁反应将分别获得以下效果：\n· <k>星超导反应</k>：极星辉域每次给予增益效果时，使其进一步提升；且创造星辉棱晶时，也会使极星辉域立即产生一次增益效果；\n· <k>星扩散反应</k>：星辉风旋与流荡风旋在创造时便会提升至二级，该效果每1秒至多触发一次；此外，星扩散反应的基础反应系数提升10%。"
+          },
+          {
+            "name": "星耀祝礼·无染复临",
+            "desc": "处于<k>极星辉域</k>中时/队伍中的角色在附近触发星扩散反应后的8秒内，安娜丝塔夏将分别进入<k>辉映·星超导</k>/<k>辉映·星扩散</k>状态。\n队伍中的角色触发超导/冰元素扩散反应时，将转为触发星超导/星扩散反应，且基于安娜丝塔夏的攻击力，提升队伍中角色造成的上述反应的基础伤害：每100点攻击力都将提升0.7%上述反应的基础伤害，至多通过这种方式提升14%伤害。"
+          },
+          {
+            "name": "雪降的恩眷",
+            "desc": "在至冬地区（挪德卡莱除外），队伍中的角色不处于战斗状态下时，将逐渐恢复生命值。该效果在秘境、征讨领域、深境螺旋中无效。\n此外，安娜丝塔夏在队伍中时，「灰眸」的能量不会下降；若其能量低于30%，还会立刻恢复至30%。"
+          }
+        ],
+        "constellations": [
+          {
+            "level": 1,
+            "name": "致往年，致未曾止熄的心",
+            "desc": "突破天赋<k>煌夜的明威</k>获得强化：<k>荣勋</k>还会使元素类型为<e:cryo>冰元素</e>的角色的攻击力提升15%，使其他元素类型的角色的元素精通提升60点。\n此外，角色被<k>封存</k>时，均分<k>荣勋</k>不再会使分享者的<k>荣勋</k>消失；安娜丝塔夏通过施放元素爆发<k>致新世界</k>封存自己时，均分至其他每名角色的<k>荣勋</k>将改为原本的300%。"
+          },
+          {
+            "level": 2,
+            "name": "致严冬，致同饮苦寒的人",
+            "desc": "施放元素战技<k>极星圣裁</k>后，依据安娜丝塔夏持有的加护，将分别获得以下效果：\n· <k>「慈爱」</k>：队伍中附近的所有角色造成的星烁反应伤害的暴击伤害提升50%，持续30秒；\n· <k>「荣耀」</k>：安娜丝塔夏的普通攻击、元素爆发<k>永夜将明</k>、解封元素战技<k>苍星圣敕·裁灭</k>会造成原本130%的伤害，持续15秒。\n\n此外，队伍中附近的所有角色造成的星烁反应伤害<k>擢升</k>5%。"
+          },
+          {
+            "level": 3,
+            "name": "向白夜，把死难的伤烧亮",
+            "desc": "元素爆发<k>致新世界</k>的技能等级提高3级。\n至多提升至15级。"
+          },
+          {
+            "level": 4,
+            "name": "向暴君，把反抗的歌来唱",
+            "desc": "<k>荣勋</k>获得强化：暴击伤害、攻击力与元素精通提升的效果改为原本的130%。"
+          },
+          {
+            "level": 5,
+            "name": "进军吧，让腐朽化作飞灰",
+            "desc": "元素战技<k>极星圣裁</k>的技能等级提高3级。\n至多提升至15级。"
+          },
+          {
+            "level": 6,
+            "name": "仰望吧，无垢的黎明将升",
+            "desc": "施放元素战技<k>极星圣裁</k>后，依据安娜丝塔夏持有的加护，将分别获得以下效果：\n· <k>「慈爱」</k>：下一次将其他角色切换至场上时，会触发一次等同于<k>苍星圣敕·凯旋</k>的效果，造成原本200%的伤害；此外，队伍中附近所有角色造成的星烁反应伤害<k>擢升</k>10%；\n· <k>「荣耀」</k>：下一次点按元素战技时，会触发一次等同于<k>苍星圣敕·裁灭</k>第三段攻击的效果，造成原本250%的伤害。若其他角色未被<k>封存</k>，则安娜丝塔夏的本次攻击视为拥有队伍中所有角色的<k>荣勋</k>。队伍中其他角色的<k>封存</k>状态结束时，上述效果将移除。此外，安娜丝塔夏造成的星烁反应伤害<k>擢升</k>20%。\n\n上述效果持续30秒，每15秒至多触发一次。"
+          }
+        ]
+      }
+    }
   }
 }

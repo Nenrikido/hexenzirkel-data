@@ -83,5 +83,67 @@
  "source": {
   "nanokaVersion": "7.2.54",
   "note": "7.3 4-star claymore, added 2026-11-21 from nanoka 7.2.52 with base stats only (510 ATK / 45.9% ER); the passive got its text in 7.2.54 and was modelled then from param_list [5.0, atk_ 0.2..0.4, proc 2.8..5.6, ICD 14.0, 10.0]: an off-field ATK% buff (revitalizingSparkAtk) and the switch-in AoE proc (revitalizingSparkSwitchIn, weapon/extraHit target)."
- }
+ },
+  "descriptions_json": {
+    "source": {
+      "provider": "amber",
+      "amberId": "12438",
+      "retrievedAt": "2026-12-27",
+      "markupRevision": 1
+    },
+    "locales": {
+      "en": {
+        "flavor": "A greatsword forged a thousand years ago, inscribed with a tale of struggle. Its blade sweeps as swift as the gale, and as fierce as flame.",
+        "passive": {
+          "name": "Song of Our Covenant",
+          "refinements": {
+            "1": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <r>20%</r>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <r>280%</r> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s.",
+            "2": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <r>25%</r>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <r>350%</r> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s.",
+            "3": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <r>30%</r>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <r>420%</r> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s.",
+            "4": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <r>35%</r>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <r>490%</r> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s.",
+            "5": "After the equipping character has been off-field for at least 5s, they gain the Revitalizing Spark effect: ATK is increased by <r>40%</r>. Switching them on-field while in combat will deal AoE DMG to nearby opponents equal to <r>560%</r> of the equipping character's ATK, and this can be triggered once every 14s. The Revitalizing Spark effect will be canceled after the character has been on-field for more than 10s."
+          }
+        }
+      },
+      "fr": {
+        "flavor": "Une épée à deux mains forgée il y a mille ans, gravée du récit d'une lutte acharnée. Sa lame fend l'air avec la rapidité du vent, et la violence des flammes.",
+        "passive": {
+          "name": "Chant de notre pacte",
+          "refinements": {
+            "1": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <r>20 %</r>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <r>280 %</r> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s.",
+            "2": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <r>25 %</r>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <r>350 %</r> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s.",
+            "3": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <r>30 %</r>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <r>420 %</r> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s.",
+            "4": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <r>35 %</r>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <r>490 %</r> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s.",
+            "5": "Lorsque le personnage équipé de l'arme fait partie de l'équipe mais n'est pas déployé pendant au moins 5 s, il obtient une étincelle revitalisante : augmente l'ATQ de <r>40 %</r>. Le déployer pendant un combat permet d'infliger des DGT de zone d'une valeur équivalant à <r>560 %</r> de son ATQ aux ennemis proches, cet effet pouvant être déclenché une fois toutes les 14 s. L'étincelle revitalisante disparaît si le personnage est déployé pendant plus de 10 s."
+          }
+        }
+      },
+      "pt": {
+        "flavor": "Um Espadão forjado há milhares de anos. Um fragmento da resistência do passado está incrustado nele. Sua lâmina é ágil como o vento e ardente como as chamas.",
+        "passive": {
+          "name": "Canto do Juramento",
+          "refinements": {
+            "1": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <r>20%</r>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <r>280%</r> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s.",
+            "2": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <r>25%</r>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <r>350%</r> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s.",
+            "3": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <r>30%</r>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <r>420%</r> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s.",
+            "4": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <r>35%</r>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <r>490%</r> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s.",
+            "5": "Após o portador ficar fora de campo por pelo menos 5s, obtém o efeito \"Faísca do Renascimento\": aumenta o ATQ em <r>40%</r>. Em combate, ao entrar em campo, causa Dano em uma AdE equivalente a <r>560%</r> do ATQ do portador nos inimigos próximos. Este efeito pode ser desencadeado no máximo 1 vez a cada 14s. O efeito Faísca do Renascimento será removido após o personagem ficar ativo mais de 10s."
+          }
+        }
+      },
+      "zh": {
+        "flavor": "于千年前锻造的大剑，铭刻着一段关于抗争的过往，其剑风如疾风般迅捷，亦如焰火般炽烈。",
+        "passive": {
+          "name": "共愿的盟誓之歌",
+          "refinements": {
+            "1": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<r>20%</r>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<r>280%</r>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。",
+            "2": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<r>25%</r>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<r>350%</r>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。",
+            "3": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<r>30%</r>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<r>420%</r>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。",
+            "4": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<r>35%</r>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<r>490%</r>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。",
+            "5": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<r>40%</r>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<r>560%</r>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。"
+          }
+        }
+      }
+    }
+  }
 }

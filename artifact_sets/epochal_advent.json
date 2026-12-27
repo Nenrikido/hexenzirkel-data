@@ -18,5 +18,43 @@
     ],
     "team_modifiers_json": {},
     "team_conditional_modifiers_json": []
+  },
+  "descriptions_json": {
+    "source": {
+      "provider": "amber",
+      "amberId": "15049",
+      "retrievedAt": "2026-12-27",
+      "markupRevision": 1
+    },
+    "locales": {
+      "en": {
+        "name": "Epochal Advent",
+        "bonuses": {
+          "2": "ATK +18%.",
+          "4": "The equipping character gains 1 Starspark when they use an Elemental Skill, Elemental Burst, or perform a Normal Attack. Up to 2 Starsparks can be held at once. The equipping character gains Undying Radiance while holding at least 1 Starspark. This effect increases the CRIT Rate of their <e:cryo>Cryo</e> DMG by 20%, with an additional 20% CRIT Rate if that DMG is Stellar Glimmer reaction DMG. The equipping character loses 1 Starspark every 3s while on the field. Undying Radiance ends when all Starsparks are extinguished."
+        }
+      },
+      "fr": {
+        "name": "Avènement historique",
+        "bonuses": {
+          "2": "Augmente l'ATQ de 18 %.",
+          "4": "Lorsque le personnage équipé de l'artéfact utilise une compétence élémentaire, un déchaînement élémentaire ou une attaque normale, il obtient une étincelle stellaire, jusqu'à un maximum de 2 étincelles. Avec des étincelles stellaires, le personnage équipé de l'artéfact obtient l'effet Éclat éternel : augmente le taux CRIT des DGT <e:cryo>Cryo</e> infligés de 20 %, avec une augmentation supplémentaire de 20 % si les DGT sont des DGT de réaction astrale. Le personnage équipé de l'artéfact perd une étincelle stellaire toutes les 3 s lorsqu'il est sur le terrain, l'éclat éternel prenant fin lorsque toutes les étincelles ont été consommées."
+        }
+      },
+      "pt": {
+        "name": "Legado Histórico",
+        "bonuses": {
+          "2": "ATQ +18%",
+          "4": "Quando o portador lançar a Habilidade Elemental, Supremo ou Ataque Normal, obtém 1 de Estrela de Fogo. Pode possuir até 2. Ao possuir Estrela de Fogo, o portador obtém Luz Inextinguível: aumenta a Taxa CRIT do Dano <e:cryo>Cryo</e> causado em 20%. Se esse Dano for considerado Dano de Reação de Brilho Estelar, aumenta a Taxa CRIT em mais 20%. Quando o portador for o personagem ativo, removerá 1 acúmulo de Estrela de Fogo a cada 3s. Depois que todas as Estrelas de Fogo apagarem, removerá o efeito Luz Inextinguível."
+        }
+      },
+      "zh": {
+        "name": "肇史之遗",
+        "bonuses": {
+          "2": "攻击力提高18%。",
+          "4": "装备者施放元素战技、元素爆发或进行普通攻击时，将获得一枚「星火」，至多持有两枚。持有「星火」时，装备者获得「不灭明光」：造成的<e:cryo>冰元素</e>伤害的暴击率提升20%，若该伤害为星烁反应伤害，则暴击率额外提升20%。装备者处于场上时，每3秒将会移除一枚「星火」；「星火」全部熄灭后，将移除「不灭明光」。"
+        }
+      }
+    }
   }
 }

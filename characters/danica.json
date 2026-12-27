@@ -689,5 +689,279 @@
         "states": []
       }
     ]
+  },
+  "descriptions_json": {
+    "source": {
+      "provider": "amber",
+      "amberId": "10000147",
+      "retrievedAt": "2026-12-27",
+      "markupRevision": 1
+    },
+    "locales": {
+      "en": {
+        "talents": {
+          "auto": {
+            "name": "Canon of Cleanliness",
+            "desc": "<k>Normal Attack</k>\nPerforms up to 4 consecutive strikes.\n\n<k>Charged Attack</k>\nDrains Stamina over time to perform continuous slashes.\nAt the end of the sequence, performs a more powerful slash.\n\n<k>Plunging Attack</k>\nPlunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact."
+          },
+          "skill": {
+            "name": "Scouring Anchor",
+            "desc": "Swings her chain and anchor to deal <e:electro>AoE Electro DMG</e> to nearby opponents and summon a <k>Storm Anchor</k>, an indispensable tool for any maid.\nThe <k>Storm Anchor</k> follows your own active character and assists in combat in different ways depending on whether or not Danica is on the field. If Danica is:\n· <k>Off field</k>: The <k>Storm Anchor</k> performs a coordinated attack that deals <e:electro>AoE Electro DMG</e> when your active character's <e:electro>Electro</e> or <e:cryo>Cryo</e> attacks hit an opponent. This effect can be triggered once every 1.5s;\n· <k>On field</k>: Danica uses the <k>Storm Anchor</k> for her Normal Attacks, dealing <e:electro>Electro DMG</e> that cannot be overridden by any other elemental infusion. She cannot perform Charged or Plunging Attacks.\n\nAdditionally, Danica can accumulate the special resource <k>Will to Cleanse</k> while the <k>Storm Anchor</k> is present. She gains this resource when another active character in your party hits an opponent with an <e:electro>Electro</e> or <e:cryo>Cryo</e> attack, or when her own Normal Attacks using the <k>Storm Anchor</k> hit an opponent.\nOnce <k>Will to Cleanse</k> reaches its maximum, Danica can consume all her <k>Will to Cleanse</k> to use a special Elemental Skill based on whether or not she is on the field. If Danica is:\n· <k>Off field</k>: Switching to Danica unleashes the special Elemental Skill <k>Will to Protect</k>, creating a Royal Aegis and causing her to enter <k>Maid: Royal Guard</k> form;\n· <k>On field</k>: Danica can use the special Elemental Skill <k>Will to Purge</k> and enter <k>Maid: Cleaner</k> form.\n\nUsing Danica's Elemental Skill again while her <k>Storm Anchor</k> is active will not refresh the existing <k>Storm Anchor</k>'s duration."
+          },
+          "burst": {
+            "name": "Rite to Cleanse the World",
+            "desc": "Takes command of the battlefield as befits the Tsaritsa's trusted retainer, unleashing 5 consecutive attacks that each deal <e:electro>AoE Electro DMG</e>.\n\n<k>Radiance: Stellar-Conduct</k>:\n· The first and fifth attacks deal additional <e:electro>AoE Electro DMG</e> that is considered Stellar-Conduct reaction DMG;\n· For 20s after using her Elemental Burst, Danica also gains additional enhancements while in an <k>Attendant Form</k>, depending on the form she is in. If Danica is in:\n<k>Maid: Royal Guard</k> form: Increases the ATK of all party members based on Danica's ATK;\n<k>Maid: Cleaner</k> form: Fills Danica's <k>Will to Cleanse</k> to its maximum and increases the DMG dealt by the special Elemental Skill <k>Will to Purge</k>.\nThe corresponding enhancements are removed when Danica leaves her <k>Attendant Form</k>."
+          }
+        },
+        "passives": [
+          {
+            "name": "Hymn of Ancient Waves",
+            "desc": "The <k>Storm Anchor</k> also reduces nearby opponents' <e:electro>Electro RES</e> by 15%.\n<k>Radiance: Stellar-Conduct</k>: Opponents near the <k>Storm Anchor</k> have their <e:electro>Electro RES</e> reduced by an additional 15% and their <e:cryo>Cryo RES</e> reduced by 30%."
+          },
+          {
+            "name": "Time to Clean House",
+            "desc": "After using <k>Will to Purge</k>, Danica gains 20% ATK SPD, and her Normal Attacks using the <k>Storm Anchor</k> grant her an additional 25 <k>Will to Cleanse</k> when they hit an opponent. The above effects can stack up to 3 times.\nDanica gains 20% ATK after using <k>Will to Protect</k>.\nEach of these effects lasts until its corresponding <k>Attendant Form</k> ends."
+          },
+          {
+            "name": "Stellar Jubilee: Nothing Overlooked",
+            "desc": "When party members trigger Superconduct, it will be changed to Stellar-Conduct, and party members' Base Stellar-Conduct DMG will be increased based on Danica's ATK: Every 100 ATK she has increases the Base Stellar-Conduct DMG by 0.7%. The maximum increase that can be gained this way is 14%.\nAdditionally, when Danica is within a <k>Polestar Field</k>, she will enter the <k>Radiance: Stellar-Conduct</k> state."
+          },
+          {
+            "name": "Unbothered by Frost and Snow",
+            "desc": "Your own party members gain the Swift Stride effect in Sheer Cold environments: Movement SPD is increased by 10% while Stamina Consumption is decreased by 10%. Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack with itself."
+          }
+        ],
+        "constellations": [
+          {
+            "level": 1,
+            "name": "Service in the Frozen Palace",
+            "desc": "Danica regenerates 20 Elemental Energy when she uses the special Elemental Skill <k>Will to Purge</k> or <k>Will to Protect</k>. This effect can be triggered once every 14s.\nAdditionally, using the Elemental Burst <k>Rite to Cleanse the World</k> increases the enhancements for <k>Maid: Cleaner</k> form by 120% and the enhancements for <k>Maid: Royal Guard</k> form by 100%."
+          },
+          {
+            "level": 2,
+            "name": "Stillness Amid Searing Sands",
+            "desc": "Danica can immediately use the special Elemental Skill <k>Will to Protect</k> when she enters combat.\nDanica gains Cleansing Edict for 6s after using her special Elemental Skill in this way. For the duration, she can hold the Normal Attack button to use the special Elemental Skill <k>Will to Purge</k>, dealing 150% of its original DMG and switching to <k>Maid: Cleaner</k> form. Cleansing Edict is removed when Danica leaves the field.\nThe above effects will not be triggered again while <k>Storm Anchor</k> is active.\n\nDanica also grants 10 stacks of <k>Raise a Chorus</k> to all nearby party members when she summons <k>Storm Anchor</k>.\nCharacters with this effect consume 1 stack of <k>Raise a Chorus</k> when dealing Stellar-Conduct reaction DMG, increasing that DMG by an amount equal to 80% of Danica's ATK.\nAdditionally, Danica can consume up to 2 stacks of <k>Raise a Chorus</k> when she deals Stellar-Conduct reaction DMG in <k>Maid: Cleaner</k> form, increasing that DMG by an amount equal to 500% of her ATK.\nResetting <k>Storm Anchor</k>'s duration or using the special Elemental Skill <k>Will to Purge</k> by holding the Normal Attack button resets the number of <k>Raise a Chorus</k> stacks held by all nearby party members."
+          },
+          {
+            "level": 3,
+            "name": "Shadow in a Forest of Blades",
+            "desc": "Increases the Level of <k>Rite to Cleanse the World</k> by 3.\nMaximum upgrade level is 15."
+          },
+          {
+            "level": 4,
+            "name": "Shield in the Bitter Cold",
+            "desc": "Other nearby party members regenerate 3 Elemental Energy when the active character protected by Royal Aegis deals Stellar-Conduct reaction DMG to an opponent. This effect can be triggered once every 3.5s.\nDanica also creates a Royal Aegis when she enters <k>Maid: Cleaner</k> form. This shield lasts until she leaves this form or leaves the field."
+          },
+          {
+            "level": 5,
+            "name": "Mediation Amid Discord",
+            "desc": "Increases the Level of <k>Scouring Anchor</k> by 3.\nMaximum upgrade level is 15."
+          },
+          {
+            "level": 6,
+            "name": "The Star That Wakes Ere Dawn Breaks",
+            "desc": "Nearby party members' Stellar-Conduct reaction DMG is <k>elevated</k> by 15% while the <k>Storm Anchor</k> is present.\nAdditionally, Danica's <k>Attendant Forms</k> gain the following enhancements:\n<k>Maid: Royal Guard</k> form: Increases the Stellar-Conduct reaction DMG dealt by the active party member by 10% for every 1000 ATK Danica has, up to a maximum increase of 40%;\n<k>Maid: Cleaner</k> form: Danica's special Elemental Skill <k>Will to Purge</k> gains 2.5% CRIT Rate and 25% CRIT DMG for every 500 ATK she has. These bonuses are capped at 10% CRIT Rate and 100% CRIT DMG.\nThese form-specific enhancements last until Danica leaves the corresponding <k>Attendant Form</k>."
+          }
+        ]
+      },
+      "fr": {
+        "talents": {
+          "auto": {
+            "name": "Canon de la propreté",
+            "desc": "<k>Attaque normale</k>\nEnchaîne jusqu'à 4 coups d'épée.\n\n<k>Attaque chargée</k>\nConsomme de l'endurance de façon continue pour exécuter une succession d'entailles aussi rapides que tranchantes.\nL'attaque chargée se termine sur un coup puissant.\n\n<k>Attaque plongeante</k>\nPlonge depuis les airs pour frapper le sol, infligeant des DGT aux ennemis en chemin et des DGT de zone à l'impact."
+          },
+          "skill": {
+            "name": "Ancre de nettoyage",
+            "desc": "Utilise une chaîne et une ancre pour infliger des <e:electro>DGT Électro de zone</e> aux ennemis proches et invoquer une <k>ancre de tempête</k>, un outil indispensable à toute domestique.\nL'<k>ancre de tempête</k> suit votre personnage dans l'équipe et l'assiste au combat de différentes manières selon que Danica soit présente ou non sur le terrain :\n· Si Danica <k>n'est pas sur le terrain</k> : l'<k>ancre de tempête</k> effectue une attaque coordonnée infligeant des <e:electro>DGT Électro de zone</e> lorsqu'une attaque <e:electro>Électro</e> ou <e:cryo>Cryo</e> de votre personnage déployé touche un ennemi, cet effet pouvant être déclenché une fois toutes les 1,5 s.\n· Si Danica <k>est sur le terrain</k> : elle utilise l'<k>ancre de tempête</k> pendant ses attaques normales pour infliger des <e:electro>DGT Électro</e> ne pouvant pas être enchantés, mais elle ne peut plus effectuer d'attaques chargées ou plongeantes.\n\nDe plus, pendant la durée d'une <k>ancre de tempête</k>, Danica peut accumuler de la <k>volonté de purification</k>, une ressource spéciale, lorsqu'une attaque <e:electro>Électro</e> ou <e:cryo>Cryo</e> d'un autre personnage de l'équipe sur le terrain touche un ennemi ou qu'elle-même touche un ennemi en utilisant son <k>ancre de tempête</k> lors d'une attaque normale.\nUne fois sa <k>volonté de purification</k> au maximum, Danica peut la <k></k>consommer pour déclencher une compétence élémentaire spéciale selon qu'elle soit ou non sur le terrain :\n· Si Danica <k>n'est pas sur le terrain</k> : basculer pour Danica déclenche la compétence élémentaire spéciale <k>Volonté de protection</k>, créant une protection royale et lui permettant de devenir une <k>domestique « Garde royale »</k>.\n· Si Danica <k>est sur le terrain</k> : elle peut utiliser sa compétence élémentaire spéciale <k>Volonté d'épuration</k> et devenir une <k>domestique « Nettoyeuse »</k>.\n\nUtiliser à nouveau la compétence élémentaire pendant la durée d'une <k>ancre de tempête</k> ne réinitialise pas la durée de l'<k>ancre de tempête</k>."
+          },
+          "burst": {
+            "name": "Cérémonie de purification",
+            "desc": "Prend le contrôle du champ de bataille comme il sied à la fidèle servante de la Tsarine pour enchaîner 5 coups, infligeant chacun des <e:electro>DGT Électro de zone</e>.\n\n<k>Radiance « Astroconduction »</k> :\n· Les 1er et 5e coups infligent des <e:electro>DGT Électro de zone</e> supplémentaires considérés comme des DGT de réaction d'Astroconduction.\n· Divers bonus sont accordés selon la <k>forme de servante</k> de Danica pendant 20 s après avoir utilisé un déchaînement élémentaire :\n<k>Domestique « Garde royale »</k> : l'ATQ de tous les personnages de l'équipe augmente selon l'ATQ de Danica.\n<k>Domestique « Nettoyeuse »</k> : la <k>volonté de purification</k> de Danica se remplit au maximum et sa compétence élémentaire spéciale <k>Volonté d'épuration</k> inflige davantage de DGT.\nCes bonus sont annulés lorsque Danica sort de sa <k>forme de servante</k>."
+          }
+        },
+        "passives": [
+          {
+            "name": "Hymne des vagues anciennes",
+            "desc": "L'<k>ancre de tempête</k> diminue également la <e:electro>RÉS Électro</e> des ennemis proches de 15 %.\n<k>Radiance « Astroconduction »</k> : la <e:electro>RÉS Électro</e> des ennemis à proximité de l'<k>ancre de tempête</k> diminue de 15 % supplémentaires et leur <e:cryo>RÉS Cryo</e> de 30 %."
+          },
+          {
+            "name": "L'heure est au grand nettoyage",
+            "desc": "Après avoir utilisé <k>Volonté d'épuration</k>, la VIT d'attaque de Danica augmente de 20 % et toucher un ennemi avec une attaque normale utilisant l'<k>ancre de tempête</k> accorde 25 pts de <k>volonté de purification</k> supplémentaires, ces effets pouvant être cumulés 3 fois maximum.\nAprès avoir utilisé <k>Volonté de protection</k>, l'ATQ de Danica augmente de 20 %.\nLes effets susmentionnés durent jusqu'à la fin de la <k>forme de servante</k> concernée."
+          },
+          {
+            "name": "Jubilé stellaire : Aucune négligence",
+            "desc": "Lorsqu'un personnage de l'équipe déclenche une réaction de Supraconduction, elle est convertie en réaction d'Astroconduction, dont les DGT de base augmentent selon l'ATQ de Danica : chaque tranche de 100 pts d'ATQ augmente les DGT de base de réaction d'Astroconduction de 0,7 %, les DGT pouvant être augmentés d'un maximum de 14 % de cette manière.\n\nDe plus, Danica passe en <k>radiance « Astroconduction »</k> lorsqu'elle se trouve dans une <k>étendue polaris</k>."
+          },
+          {
+            "name": "Insensible au gel et à la neige",
+            "desc": "Dans les zones de Grand froid, vos personnages dans l'équipe obtiennent l'effet Foulée célère : augmente la VIT de déplacement de 10 % et diminue la consommation d'endurance de 10 %.\nCet effet ne s'applique pas dans les donjons, dans les Donjons de la conquête et dans les Profondeurs spiralées, et ne peut pas être cumulé."
+          }
+        ],
+        "constellations": [
+          {
+            "level": 1,
+            "name": "Service dans le palais glacé",
+            "desc": "Lorsque Danica déclenche la compétence élémentaire spéciale <k>Volonté d'épuration</k> ou <k>Volonté de protection</k>, elle récupère 20 pts d'énergie élémentaire, cet effet pouvant être déclenché une fois toutes les 14 s.\nDe plus, après avoir utilisé le déchaînement élémentaire <k>Cérémonie de purification</k>, les effets bonus de la forme de <k>domestique « Nettoyeuse »</k> augmentent de 120 %, et ceux de la forme de <k>domestique « Garde royale »</k> de 100 %."
+          },
+          {
+            "level": 2,
+            "name": "Calme dans les sables brûlants",
+            "desc": "Danica peut utiliser immédiatement sa compétence élémentaire spéciale <k>Volonté de protection</k> lorsqu'elle entre en combat.\nAprès avoir utilisé sa compétence élémentaire spéciale de cette manière, Danica obtient un édit de purification pendant 6 s : permet d'utiliser son attaque normale avec un appui long pour déclencher sa compétence élémentaire spéciale <k>Volonté d'épuration</k>, infligeant des DGT d'une valeur équivalant à 150 % des DGT d'origine, et passer en <k>domestique « Nettoyeuse »</k>. L'édit de purification est annulé lorsque Danica quitte le terrain.\nLes effets ci-dessus ne peuvent pas être déclenchés à nouveau pendant la durée de l'<k>ancre de tempête</k>.\n\nEn invoquant une <k>ancre de tempête</k>, Danica accorde également 10 cumuls de <k>chœur de célébration</k> à tous les personnages de l'équipe à proximité.\nLorsqu'un personnage avec cet effet inflige des DGT de réaction d'Astroconduction, il consomme 1 cumul de <k>chœur de célébration</k> pour augmenter les DGT infligés d'une valeur équivalant à 80 % de l'ATQ de Danica.\nDe plus, lorsque Danica inflige des DGT de réaction d'Astroconduction alors qu'elle est en forme de <k>domestique « Nettoyeuse »</k>, elle peut consommer jusqu'à 2 cumuls de <k>chœur de célébration</k> pour augmenter les DGT infligés d'une valeur équivalant à 500 % de son ATQ.\nRéinitialiser la durée de l'<k>ancre de tempête</k> ou déclencher la compétence élémentaire spéciale <k>Volonté d'épuration</k> en utilisant une attaque normale avec un appui long réinitialise le cumuls de <k>chœur de célébration</k> des personnages de l'équipe à proximité."
+          },
+          {
+            "level": 3,
+            "name": "Ombre dans la forêt de lames",
+            "desc": "Niveau d'aptitude <k>Cérémonie de purification</k> +3.\nNiveau max : 15"
+          },
+          {
+            "level": 4,
+            "name": "Bouclier dans le froid glacial",
+            "desc": "Lorsque le personnage déployé bénéficie d'une protection royale et inflige des DGT de réaction d'Astroconduction à un ennemi, les autres personnages de l'équipe récupère 3 pts d'énergie élémentaire, cet effet pouvant être déclenché une fois toutes les 3,5 s.\nDe plus, la forme de <k>domestique « Nettoyeuse »</k> de Danica déploie également une protection royale, qui disparaît si elle sort de cette forme ou quitte le terrain."
+          },
+          {
+            "level": 5,
+            "name": "Médiation dans la discorde",
+            "desc": "Niveau d'aptitude <k>Ancre de nettoyage</k> +3.\nNiveau max : 15"
+          },
+          {
+            "level": 6,
+            "name": "L'étoile qui s'éveille avant l'aube",
+            "desc": "Lorsqu'une <k>ancre de tempête</k> est présente, les DGT de réaction d'Astroconduction infligés par les personnages de l'équipe à proximité bénéficient d'une <k>élévation</k> de 15 %.\nDe plus, les <k>formes de servante</k> de Danica sont renforcées :\n<k>Domestique « Garde royale »</k> : chaque tranche de 1 000 pts d'ATQ de Danica augmente les DGT de réaction d'Astroconduction infligés par votre personnage déployé de 10 %, jusqu'à un maximum de 40 %.\n<k>Domestique « Nettoyeuse »</k> : chaque tranche de 500 pts d'ATQ de Danica augmente le taux CRIT de la compétence élémentaire spéciale <k>Volonté d'épuration</k> de Danica de 2,5 % et les DGT CRIT de 25 %, le taux CRIT pouvant être augmenté d'un maximum de 10 % et les DGT CRIT de 100 % de cette manière.\nLes renforcements susmentionnés durent jusqu'à ce que Danica quitte la <k>forme de servante</k> concernée."
+          }
+        ]
+      },
+      "pt": {
+        "talents": {
+          "auto": {
+            "name": "Lei Canônica da Limpeza",
+            "desc": "<k>Ataque Normal</k>\nRealiza até 4 golpes consecutivos.\n\n<k>Ataque Carregado</k>\nDrena Stamina ao longo do tempo para realizar cortes contínuos.\nAo final da sequência, realiza um corte ainda mais poderoso.\n\n<k>Ataque Imersivo</k>\nMergulha em pleno ar para golpear o chão, causando dano aos inimigos em seu caminho e infligindo dano em uma AdE durante o impacto."
+          },
+          "skill": {
+            "name": "Faxinâncora",
+            "desc": "Brande sua corrente e Âncora do Navio, causando <e:electro>Dano Electro em AdE</e> contra os inimigos próximos, e invocando a <k>Âncora Trovejante</k> essencial de uma Empregada.\nA <k>Âncora Trovejante</k> seguirá o personagem da equipe, e lutará de formas coordenadas diferentes se Danica estiver ou não em campo. Se Danica estiver:\n· <k>Fora de campo</k>: quando o ataque do personagem ativo <e:electro>Electro</e> ou <e:cryo>Cryo</e> atingir um inimigo, <k>Âncora Trovejante</k> realizará um Ataque Coordenado que causa <e:electro>Dano Electro em AdE</e>. Esse efeito pode ser desencadeado uma vez a cada 1.5s.\n· <k>Ativa</k>: quando Danica realizar um Ataque Normal, brandirá sua <k>Âncora Trovejante</k> para causar <e:electro>Dano Electro</e> que não pode ser substituído. Não será possível realizar Ataques Carregados e Imersivos.\n\nAlém disso, na duração de <k>Âncora Trovejante</k>, quando os ataques dos outros personagens ativos <e:electro>Electro</e> ou <e:cryo>Cryo</e> atingirem um inimigo, ou quando Danica atingir um inimigo com seu Ataque Normal brandindo sua <k>Âncora Trovejante</k>, ela acumulará a <k>Intenção Faxineira</k> especial.\nQuando <k>Intenção Faxineira</k> alcançar o máximo, consumirá tudo de <k>Intenção Faxineira</k> para lançar a Habilidade Elemental especial dependendo se Danica for ou não a personagem ativa. Se Danica estiver:\n· <k>Fora de campo</k>: troca para Danica como personagem ativa e lança a Habilidade Elemental especial <k>Determinação Protetora</k>, criando um Escudo Real e fazendo Danica entrar no estado <k>Empregada: Proteção Real</k>.\n· <k>Ativa</k>: Danica pode lançar sua Habilidade Elemental especial <k>Determinação Purificadora</k>, e entra no estado <k>Empregada: Faxineira</k>.\n\nNa duração de <k>Âncora Trovejante</k>, lançar a Habilidade Elemental novamente não redefinirá a duração da <k>Âncora Trovejante</k> que você já possui."
+          },
+          "burst": {
+            "name": "Ritual de Limpeza",
+            "desc": "Assume o comando do campo de batalha como retentora da Tsaritsa, lançando um ataque de cinco golpes, cada um causando <e:electro>Dano Electro em AdE</e>.\n\n<k>Brilho Reluzente: Supercondutor Estelar</k>:\n· O primeiro e o quinto golpe do ataque causarão <e:electro>Dano Electro em AdE</e> adicional que é considerado Dano de Supercondutor Estelar.\n· Nos 20s após lançar o Supremo, se Danica estiver em <k>Forma Servente</k>, obtém fortalecimentos correspondentes. Se Danica estiver em:\n<k>Empregada: Proteção Real</k>: aumenta o ATQ de todos os membros da equipe com base no ATQ de Danica.\n<k>Empregada: Faxineira</k>: faz Danica acumular <k>Intenção Faxineira</k> ao máximo, e aumenta o Dano causado ao lançar a Habilidade Elemental especial <k>Determinação Purificadora</k>.\nAo sair de <k>Forma Servente</k>, removerá os respectivos fortalecimentos."
+          }
+        },
+        "passives": [
+          {
+            "name": "Canto do Mar Antigo",
+            "desc": "<k>Âncora Trovejante</k> reduz a <e:electro>RES Electro</e> dos inimigos próximos em 15%.\n<k>Brilho Reluzente: Supercondutor Estelar</k>: <k>Âncora Trovejante</k> reduz a <e:electro>RES Electro</e> em mais 15%, e reduz a <e:cryo>RES Cryo</e> em 30%."
+          },
+          {
+            "name": "Dia da Faxina",
+            "desc": "Depois de lançar <k>Determinação Purificadora</k>, aumenta a velocidade de ataque de Danica em 20%, e brande a <k>Âncora Trovejante</k> para realizar um Ataque Normal que, ao atingir um inimigo, faz ela obter 25 a mais de <k>Intenção Faxineira</k>. Esse efeito pode ser acumulado até 3 vezes.\nDepois de lançar <k>Determinação Protetora</k>, aumenta o ATQ de Danica em 20%.\nEsses efeitos durarão até o fim da <k>Forma Servente</k> correspondente."
+          },
+          {
+            "name": "Bênção das Estrelas: Nada Ignorado",
+            "desc": "Quando um membro da equipe desencadear Supercondutor, desencadeará Supercondutor Estelar, e aumentará o Dano Básico de Supercondutor Estelar causado pelo personagem com base no ATQ de Danica: cada 100 de ATQ aumenta o Dano Básico de Supercondutor Estelar em 0.7%. É possível aumentar o Dano até 14% dessa forma.\nAlém disso, quando estiver dentro de <k>Campo da Estrela Polar</k>, Danica entrará no estado <k>Brilho Estelar: Supercondutor Estelar</k>."
+          },
+          {
+            "name": "Insensível perante a Neve",
+            "desc": "Quando estiver em ambientes de Frio Extremo, os membros do seu grupo ganham o efeito Passos Ágeis: Veloc. Mov. aumenta em 10% e reduz o consumo de Stamina em 10%. Não tem efeito em Domínios, Domínios Dizimados ou Abismo do Espiral. O efeito Passos Ágeis não se acumula."
+          }
+        ],
+        "constellations": [
+          {
+            "level": 1,
+            "name": "Serviço ao Palácio Congelado",
+            "desc": "Ao lançar a Habilidade Elemental especial <k>Determinação Purificadora</k> ou <k>Determinação Protetora</k>, regenera 20 de Energia Elemental para Danica. Esse efeito pode ser desencadeado uma vez a cada 14s.\nAlém disso, ao lançar o Supremo <k>Ritual de Limpeza</k>, aumenta o fortalecimento de <k>Empregada: Faxineira</k> em 120% e de <k>Empregada: Proteção Real</k> em 100%."
+          },
+          {
+            "level": 2,
+            "name": "Quietude Perante as Areias",
+            "desc": "Cada vez que entrar em batalha, Danica pode lançar imediatamente sua Habilidade Elemental Especial <k>Determinação Protetora</k>.\nEla também obtém Comando de Limpeza por 6s após lançar a Habilidade Elemental Especial dessa forma: nesse período, ela pode manter pressionado o ataque para lançar a Habilidade Elemental Especial <k>Determinação Purificadora</k>, causando 150% do Dano original e trocando para o estado <k>Empregada: Faxineira</k>. Quando Danica sair de campo, remove Comando de Limpeza.\nEsse efeito não pode ser desencadeado novamente na duração de <k>Âncora Trovejante</k>.\n\nAo invocar a <k>Âncora Trovejante</k>, Danica concede 10 acúmulos de <k>Eulogia</k> para todos os membros próximos da equipe.\nQuando personagens que possuem esse efeito causarem Dano de Supercondutor Estelar, consumirão 1 acúmulo de <k>Eulogia</k> para aumentar o Dano causado. É possível aumentar o Dano em 80% do ATQ de Danica.\nAlém disso, quando Danica está em <k>Empregada: Faxineira</k> e causar Dano de Supercondutor Estelar, pode consumir até 2 acúmulos de <k>Eulogia</k> para aumentar o Dano causado em 500% de seu ATQ.\nQuando redefinir a duração de <k>Âncora Trovejante</k> ou lançar a Habilidade Elemental Especial <k>Determinação Purificadora</k> através de manter pressionado o Ataque Normal, redefinirá todos os acúmulos de <k>Eulogia</k> possuídos por todos os membros próximos da equipe."
+          },
+          {
+            "level": 3,
+            "name": "Sombra Errante da Floresta de Lâminas",
+            "desc": "Aumenta o nível do <k>Ritual de Limpeza</k> em 3.\nO nível máximo de elevação é 15."
+          },
+          {
+            "level": 4,
+            "name": "Proteção das Terras Geladas",
+            "desc": "Quando o personagem ativo estiver sob a proteção do Escudo Real e causar Dano de Supercondutor Estelar contra o inimigo, regenerará 3 de Energia Elemental para os outros personagens próximos da equipe. Esse efeito pode ser desencadeado uma vez a cada 3.5s.\nAlém disso, quando Danica entrar no estado <k>Empregada: Faxineira</k>, também criará um Escudo Real que durará até Danica sair desse estado ou sair de campo."
+          },
+          {
+            "level": 5,
+            "name": "Mediação de Conflitos",
+            "desc": "Aumenta o nível da <k>Faxinâncora</k> em 3.\nO nível máximo de elevação é 15."
+          },
+          {
+            "level": 6,
+            "name": "Estrela Desperta do Amanhecer",
+            "desc": "Na duração de <k>Âncora Trovejante</k>, <k>Eleva</k> o Dano de Supercondutor Estelar causado pelos personagens da equipe em 15%.\nAlém disso, <k>Forma Servente</k> de Danica é fortalecida:\nEstado <k>Empregada: Proteção Real</k>: aumenta o Dano de Supercondutor Estelar do personagem ativo em 10% a cada 1.000 do ATQ de Danica. É possível aumentar até 40%.\nEstado <k>Empregada: Faxineira</k>: aumenta a Taxa CRIT em 2.5% e o Dano CRIT em 25% da Habilidade Elemental Especial de Danica <k>Determinação Purificadora</k> a cada 500 de seu ATQ. É possível aumentar a Taxa CRIT até 10% e o Dano CRIT até 100% dessa forma.\nEsse fortalecimento dura até Danica sair da <k>Forma Servente</k> correspondente."
+          }
+        ]
+      },
+      "zh": {
+        "talents": {
+          "auto": {
+            "name": "至洁典律",
+            "desc": "<k>普通攻击</k>\n进行至多四段的连续挥砍。\n\n<k>重击</k>\n持续消耗体力，快速进行连续的斩击。\n重击结束时，会进行一次格外有力的挥砍。\n\n<k>下落攻击</k>\n从空中下坠冲击地面，攻击下落路径上的敌人，并在落地时造成范围伤害。"
+          },
+          "skill": {
+            "name": "涤尘准锚",
+            "desc": "挥动锁链与船锚，对周围的敌人造成<e:electro>雷元素范围伤害</e>，并召唤出作为女仆必备的<k>准雷定锚</k>。\n<k>准雷定锚</k>将跟随队伍中自己的角色，并会依据达妮卡是否处于场上，以不同的方式协助战斗。若达妮卡处于：\n· <k>后台</k>：队伍中当前场上角色的元素类型为<e:electro>雷元素</e>或<e:cryo>冰元素</e>的攻击命中敌人时，<k>准雷定锚</k>将进行协同攻击，造成<e:electro>雷元素范围伤害</e>，该效果每1.5秒至多触发一次；\n· <k>场上</k>：达妮卡进行普通攻击时，将转为挥舞<k>准雷定锚</k>，造成无法被附魔覆盖的<e:electro>雷元素伤害</e>，无法进行重击与下落攻击。\n\n此外，<k>准雷定锚</k>存在期间，队伍中当前场上其他角色的元素类型为<e:electro>雷元素</e>或<e:cryo>冰元素</e>的攻击命中敌人时，或达妮卡挥舞<k>准雷定锚</k>进行的普通攻击命中敌人时，还会为达妮卡积攒特殊的<k>涤尘的心意</k>。\n<k>涤尘的心意</k>积攒至上限时，依据达妮卡是否处于场上，可以消耗所有的<k>涤尘的心意</k>，施放对应的特殊元素战技。若达妮卡处于：\n· <k>后台</k>：将达妮卡切换至场上时，将施放特殊的元素战技<k>护持之志</k>，展开御卫护盾，并使达妮卡进入<k>女仆·御前护卫</k>形态；\n· <k>场上</k>：达妮卡可以施放特殊的元素战技<k>荡除之志</k>，并进入<k>女仆·清扫者</k>形态。\n\n<k>准雷定锚</k>存在期间，再次施放元素战技时，不会刷新已有的<k>准雷定锚</k>的持续时间。"
+          },
+          "burst": {
+            "name": "净世卫仪",
+            "desc": "以女皇近臣之仪统御战场，连续进行五段攻击，分别造成<e:electro>雷元素范围伤害</e>。\n\n<k>辉映·星超导</k>：\n· 第一段与第五段攻击还会额外造成视为星超导反应伤害的<e:electro>雷元素范围伤害</e>；\n· 施放元素爆发后的20秒内，若达妮卡处于<k>侍者形态</k>，还会分别获得对应的强化效果。若达妮卡处于：\n<k>女仆·御前护卫</k>形态：队伍中所有角色的攻击力提升，提升值基于达妮卡的攻击力；\n<k>女仆·清扫者</k>形态：使达妮卡的<k>涤尘的心意</k>积攒至上限，并使特殊元素战技<k>荡除之志</k>造成更高的伤害。\n退出<k>侍者形态</k>时，移除对应的强化效果。"
+          }
+        },
+        "passives": [
+          {
+            "name": "古海浪的咏歌",
+            "desc": "<k>准雷定锚</k>还会使附近敌人的<e:electro>雷元素抗性</e>降低15%。\n<k>辉映·星超导</k>：<k>准雷定锚</k>附近敌人的<e:electro>雷元素抗性</e>额外降低15%，<e:cryo>冰元素抗性</e>降低30%。"
+          },
+          {
+            "name": "应是扫除之日",
+            "desc": "施放<k>荡除之志</k>后，达妮卡的攻击速度提升20%，且挥舞<k>准雷定锚</k>进行普通攻击命中敌人时，还会额外获得25点<k>涤尘的心意</k>；上述效果至多叠加3层。\n施放<k>护持之志</k>后，达妮卡的攻击力提升20%。\n上述每种效果分别持续至对应的<k>侍者形态</k>结束。"
+          },
+          {
+            "name": "星耀祝礼·纤毫不遗",
+            "desc": "队伍中的角色触发超导反应时，将转为触发星超导反应，且基于达妮卡的攻击力，提升队伍中角色造成的星超导反应的基础伤害：每100点攻击力都将提升0.7%星超导反应的基础伤害，至多通过这种方式提升14%伤害。\n此外，处于<k>极星辉域</k>中时，达妮卡将会进入<k>辉映·星超导</k>状态。"
+          },
+          {
+            "name": "霜雪无犯之姿",
+            "desc": "在严寒环境下，队伍中自己的角色获得迅行效果：移动速度提高10%；同时，体力消耗降低10%。该效果在秘境、征讨领域、深境螺旋中无效，迅行效果无法叠加。"
+          }
+        ],
+        "constellations": [
+          {
+            "level": 1,
+            "name": "冰宫殿的奉侍",
+            "desc": "施放特殊元素战技<k>荡除之志</k>或<k>护持之志</k>时，还会为达妮卡恢复20点元素能量，该效果每14秒至多触发一次。\n此外，施放元素爆发<k>净世卫仪</k>后，<k>女仆·清扫者</k>形态对应的强化效果提升120%，<k>女仆·御前护卫</k>形态对应的强化效果提升100%。"
+          },
+          {
+            "level": 2,
+            "name": "炽流砂的静心",
+            "desc": "每次进入战斗时，达妮卡可以立刻施放特殊元素战技<k>护持之志</k>。\n通过这种方式施放该特殊元素战技后的6秒内，达妮卡将获得「清扫御令」：期间，达妮卡可以长按普通攻击施放特殊元素战技<k>荡除之志</k>，造成原本150%的伤害，并切换至<k>女仆·清扫者</k>形态。达妮卡退场时，将移除「清扫御令」。\n上述效果在<k>准雷定锚</k>的持续期间内不会再次触发。\n\n召唤<k>准雷定锚</k>时，达妮卡还会为队伍中附近的所有角色赋予10层<k>祝歌</k>。\n持有该效果的角色造成星超导反应伤害时，将消耗一层<k>祝歌</k>，提升造成的伤害，提升值相当于达妮卡攻击力的80%。\n此外，达妮卡在<k>女仆·清扫者</k>形态下造成星超导反应伤害时，可以消耗至多2层<k>祝歌</k>，提升造成的伤害，提升值相当于达妮卡攻击力的500%。\n重置<k>准雷定锚</k>的持续时间或通过长按普通攻击施放特殊元素战技<k>荡除之志</k>时，将重置队伍中附近的所有角色拥有的<k>祝歌</k>层数。"
+          },
+          {
+            "level": 3,
+            "name": "刃林锋的游影",
+            "desc": "元素爆发<k>净世卫仪</k>的技能等级提高3级。\n至多提升至15级。"
+          },
+          {
+            "level": 4,
+            "name": "苦寒地的护持",
+            "desc": "处于御卫护盾庇护下的当前场上角色对敌人造成星超导反应伤害时，还会为队伍中附近的其他角色恢复3点元素能量，该效果每3.5秒至多触发一次。\n此外，达妮卡进入<k>女仆·清扫者</k>形态时，也会展开御卫护盾，持续至达妮卡退出该形态或退场。"
+          },
+          {
+            "level": 5,
+            "name": "纠葛场的斡旋",
+            "desc": "元素战技<k>涤尘准锚</k>的技能等级提高3级。\n至多提升至15级。"
+          },
+          {
+            "level": 6,
+            "name": "醒于晨前之星",
+            "desc": "<k>准雷定锚</k>存在期间，队伍中附近的角色造成的星超导反应伤害<k>擢升</k>15%。\n此外，达妮卡的<k>侍者形态</k>获得强化：\n<k>女仆·御前护卫</k>形态：基于达妮卡的攻击力，每1000点攻击力都会使队伍中当前场上角色造成的星超导反应伤害提升10%，至多提升40%；\n<k>女仆·清扫者</k>形态：基于达妮卡的攻击力，每500点攻击力都会使达妮卡的特殊元素战技<k>荡除之志</k>的暴击率提升2.5%，暴击伤害提升25%，至多通过这种方式使暴击率提升10%，暴击伤害提升100%。\n上述强化效果持续至达妮卡退出对应的<k>侍者形态</k>。"
+          }
+        ]
+      }
+    }
   }
 }

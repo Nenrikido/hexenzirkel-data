@@ -18,5 +18,43 @@
     ],
     "team_modifiers_json": {},
     "team_conditional_modifiers_json": []
+  },
+  "descriptions_json": {
+    "source": {
+      "provider": "amber",
+      "amberId": "15050",
+      "retrievedAt": "2026-12-27",
+      "markupRevision": 1
+    },
+    "locales": {
+      "en": {
+        "name": "Empyrean Sojourn",
+        "bonuses": {
+          "2": "Energy Recharge +20%.",
+          "4": "Increases the equipping character's Elemental Skill and Elemental Burst DMG by 25%.\nThis may gain completely new blessings once the Xiao Lanterns rise high in the sky once more..."
+        }
+      },
+      "fr": {
+        "name": "Séjour empyréen",
+        "bonuses": {
+          "2": "Augmente la recharge d'énergie de 20 %.",
+          "4": "Augmente les DGT infligés par les compétences et déchaînements élémentaires du personnage équipé de l'artéfact de 25 %.\nCela pourrait apporter des bénédictions totalement inédites une fois que les lanternes célestes s'élèveront de nouveau haut dans le ciel..."
+        }
+      },
+      "pt": {
+        "name": "Horizonte Esmeralda",
+        "bonuses": {
+          "2": "Recarga de Energia +20%",
+          "4": "Aumenta o Dano da Habilidade Elemental e do Supremo do portador em 25%.\nQuando a Lanterna Celeste ascender novamente, talvez possua uma nova bênção..."
+        }
+      },
+      "zh": {
+        "name": "遥天奉翠华引",
+        "bonuses": {
+          "2": "元素充能效率提高20%。",
+          "4": "装备者的元素战技与元素爆发造成的伤害提升25%。\n霄灯再度升起时，或许还会得到全新的加护…"
+        }
+      }
+    }
   }
 }
