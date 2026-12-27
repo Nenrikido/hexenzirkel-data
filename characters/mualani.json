@@ -157,24 +157,24 @@
       {
         "conditionKey": "A4Passive",
         "source": "Mualani",
-        "description": "+15% base dmg per stack",
+        "description": "Wavechaser's Exploits: Boomsharka-laka DMG increased by 15%/30%/45% of Max HP (flat, added to base DMG, not a base-DMG multiplier)",
         "states": [
           {
             "value": "1 stack",
             "modifiers": {
-              "burst_base_dmg_": 0.15
+              "burst_dmgInc_from_maxHp_": 0.15
             }
           },
           {
             "value": "2 stack",
             "modifiers": {
-              "burst_base_dmg_": 0.3
+              "burst_dmgInc_from_maxHp_": 0.3
             }
           },
           {
             "value": "3 stack",
             "modifiers": {
-              "burst_base_dmg_": 0.45
+              "burst_dmgInc_from_maxHp_": 0.45
             }
           }
         ]
